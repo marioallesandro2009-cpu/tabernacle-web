@@ -30,3 +30,9 @@ Thumbs.db
 # public/build SENGAJA di-commit: server cPanel tidak punya Node.js
 !/public/build
 /.claude
+
+# Dokumen internal & skrip server: hanya disimpan lokal / di server, tidak dipublikasikan
+/DEPLOY.md
+/LAPORAN_PROJECT.md
+/AUDIT_SEO.md
+/deploy.sh
