@@ -2733,5 +2733,1114 @@
             "Tipping for tour leader, guide and driver IDR 1,600,000 per person"
         ],
         "terms": "<ul><li>Minimum departure 20 adult participants</li><li>The Child column in the schedule = child without a bed (IDR 69,050,000)</li><li>Passport valid at least 7 months after the return date</li><li>Series group tour programme (consortium) of several travel agents, bookings are first come first served</li><li>Deposit IDR 10,000,000 per person with a passport copy</li><li>Participants over 69 or with physical or mental limitations must be accompanied and pay an extra insurance premium</li><li>Airport tax, fuel surcharge, tipping, visa, schedules and prices may change at any time</li></ul>"
+    },
+    "1-day-trip-ciwidey": {
+        "name": "1 Day Trip Ciwidey",
+        "dates_label": "December 2026 – January 2027: 20, 22, 24, 25, 26, 29, 31 Dec; 2, 5, 9, 16, 24, 31 Jan",
+        "itinerary": [
+            {
+                "title": "CIWIDEY IN ONE DAY",
+                "text": "Pick-up from 04:00 at your meeting point, then drive to Ciwidey. Kawah Rengganis, Sultan's Basket and the longest bridge in Bandung, lunch, Phinisi Resto, Situ Patenggang lake, Golesat and the Rabbit House, souvenir shopping, then back to the meeting point around 21:00–23:00.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Return Elf/Bus transport, fully air-conditioned",
+            "Driver and co-driver",
+            "Tolls and fuel",
+            "Tourist parking fees",
+            "Mineral water",
+            "Simple first-aid kit",
+            "Jasa Raharja insurance",
+            "Tour guide and tour leader",
+            "Photo documentation",
+            "Group photo banner",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Entrance tickets and rides",
+            "Meals",
+            "Anything not listed under inclusions",
+            "Crew tips (voluntary)"
+        ],
+        "terms": "<ul><li>Pick-up points: Bogor (Citereup toll exit), Depok (Cisalak toll exit), Tangerang (Al-A'zhom Mosque, Transmart Cikokol, Kebon Nanas, WTC Serpong), Jakarta (Kebon Jeruk 2 toll exit, Plaza Semanggi, Hotel Ibis Slipi, UKI Cawang stop), Bekasi (Hotel Amarossa stop), West Cikarang, Karawang (Badami toll exit), Purwakarta (Sadang toll exit)</li><li>Deposit IDR 150,000 per person, non-refundable</li><li>Full payment at the latest 1 day before departure</li><li>Seats are limited on each date; the rundown may change with conditions on the day</li></ul>"
+    },
+    "1-day-trip-bogor-escape": {
+        "name": "1 Day Trip Bogor Escape",
+        "dates_label": "January – February 2027: 10, 17, 24, 31 Jan; 7, 14, 21, 28 Feb",
+        "itinerary": [
+            {
+                "title": "BOGOR IN ONE DAY",
+                "text": "Meet at 05:00 at Ice Juice Kedungsari, Kebon Jeruk. Breakfast at Kedai Es Teh Jaya Abadi, explore the Bogor Botanical Gardens, lunch and street food on Jalan Surya Kencana, shopping at Michelle Bakery, back around 17:30.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Air-conditioned Jakarta – Bogor return transport (driver and fuel included)",
+            "Tolls and parking",
+            "Tour programme as per the rundown",
+            "Bogor Botanical Gardens entrance ticket",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Transport to the meeting point",
+            "Food and drinks outside the itinerary",
+            "Ride tickets",
+            "Driver tip (voluntary)"
+        ],
+        "terms": "<ul><li>Meeting point: Ice Juice Kedungsari, Jl. Perjuangan, Kebon Jeruk</li><li>Minimum departure 6 participants</li><li>Deposit IDR 150,000 per person, non-refundable</li><li>Full payment at the latest 1 day before departure</li><li>Seats are limited; the rundown may change with conditions on the day</li></ul>"
+    },
+    "2d1n-pulau-pari": {
+        "name": "2D1N Pulau Pari",
+        "dates_label": "December 2026 – January 2027 (Saturday–Sunday, price by departure point)",
+        "itinerary": [
+            {
+                "title": "KALI ADEM PORT – PARI ISLAND",
+                "text": "Meet at Kali Adem port at 06:00 and cross to Pari Island. Check in, go snorkelling, explore Perawan beach, then dinner and a barbecue.",
+                "hotel": "Penginapan di Pulau Pari"
+            },
+            {
+                "title": "PARI ISLAND – KALI ADEM",
+                "text": "Optional sunrise hunt, breakfast, a tour around the island and back to Kali Adem pier around 12:00.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Return boat transport",
+            "Pasir Perawan beach entrance ticket",
+            "Pari Island entrance ticket",
+            "Pier ticket",
+            "Life jacket",
+            "Travel levy",
+            "Simple first-aid kit",
+            "Tour leader and tour guide",
+            "ID card",
+            "Group photo banner",
+            "Photo lay bag",
+            "DSLR documentation",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Snorkelling gear",
+            "Meals",
+            "Anything not listed under inclusions"
+        ],
+        "terms": "<ul><li>Price by departure point: Muara Angke port IDR 535,000, Baywalk Mall pier IDR 880,000, Sunda Kelapa pier IDR 905,000</li><li>Deposit IDR 150,000 per person, non-refundable</li><li>Full payment at the latest 1 day before departure</li><li>Seats are limited; the rundown may change with conditions on the day</li></ul>"
+    },
+    "2d1n-bandung-lembang-tour": {
+        "name": "2D1N Bandung – Lembang Tour",
+        "dates_label": "October 2026 – February 2027 (low season)",
+        "itinerary": [
+            {
+                "title": "ARRIVAL IN BANDUNG – LEMBANG",
+                "text": "Meet the team at the agreed place, then head to Lembang and pick 2 attractions: Tangkuban Perahu, Orchid Forest, The Lodge Maribaya, Floating Market, Farm House, The Great Asia Africa or Dusun Bambu. If time allows, stop at Gedung Sate, Jalan Asia Afrika, Alun-Alun and Jalan Braga, then check in to the hotel.",
+                "hotel": "Hyper Inn / 88 / setaraf"
+            },
+            {
+                "title": "BANDUNG – DEPARTURE",
+                "text": "Breakfast, check-out, shopping at Rumah Mode, Heritage Factory Outlet, Cihampelas and Kartika Sari / Prima Rasa, lunch at a local restaurant, then a drop-off in Bandung.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Executive transport (driver, fuel, tolls, parking)",
+            "1 night at the selected hotel (twin/triple share)",
+            "Breakfast at the hotel 1x",
+            "Lunch 2x",
+            "Entrance tickets as per the selected programme",
+            "Mineral water",
+            "Free photo and video documentation (minimum 8 participants)",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Anything not listed under inclusions",
+            "Costs caused by force majeure",
+            "Travel insurance (can be added for an extra fee)"
+        ],
+        "terms": "<ul><li>Price per person by group size: 2 pax IDR 2,345,000 (Avanza); 3 pax IDR 2,050,000; 4 pax IDR 1,900,000; 5 pax IDR 1,940,000 (Innova); 6 pax IDR 1,850,000; 7 pax IDR 1,800,000 (Hyundai H-1); 8 pax IDR 1,950,000 (Hiace); 9 pax IDR 1,895,000</li><li>Pick-up and drop-off in Jakarta/Kertajati, extra per person: 2 pax IDR 630,000; 3 pax IDR 500,000; 4 pax IDR 430,000; 5 pax IDR 375,000; 6–7 pax IDR 350,000/325,000; 8 pax IDR 325,000; 9 pax IDR 315,000</li><li>Minimum 2 participants; hotel rates are dynamic</li><li>Cancellation by the booker after payment: the deposit is not refundable</li><li>Insurance is not included; weather and natural disasters are beyond our responsibility</li></ul>"
+    },
+    "2d1n-lembang-ciwidey-tour": {
+        "name": "2D1N Lembang – Ciwidey Tour",
+        "dates_label": "October 2026 – February 2027 (low season)",
+        "itinerary": [
+            {
+                "title": "ARRIVAL IN BANDUNG – LEMBANG – BANDUNG",
+                "text": "Meet the team at the agreed place, then go to Lembang and pick 2 attractions (Tangkuban Perahu, Orchid Forest, The Lodge Maribaya, Floating Market, Farm House, The Great Asia Africa). Continue to Bandung city: Gedung Sate, Jalan Asia Afrika, Alun-Alun, Jalan Braga, then check in.",
+                "hotel": "Hyper Inn / 88 / setaraf"
+            },
+            {
+                "title": "BANDUNG – CIWIDEY – DEPARTURE",
+                "text": "Breakfast, check-out and on to Ciwidey: Kawah Putih then Kawah Rengganis (Suspension Bridge, Golesat, Sultan's Basket), lunch at a local restaurant and back to the drop-off point in Bandung.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Executive transport (driver, fuel, tolls, parking)",
+            "1 night at the selected hotel (twin/triple share)",
+            "Breakfast at the hotel 1x",
+            "Lunch 2x",
+            "Entrance tickets as per the selected programme",
+            "Mineral water",
+            "Free photo documentation",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Anything not listed under inclusions",
+            "Costs caused by force majeure",
+            "Travel insurance (can be added for an extra fee)"
+        ],
+        "terms": "<ul><li>Price per person by group size: 2 pax IDR 2,500,000 (Avanza); 3 pax IDR 2,215,000; 4 pax IDR 2,075,000; 5 pax IDR 2,110,000 (Innova); 6 pax IDR 2,035,000; 7 pax IDR 1,980,000 (Hyundai H-1); 8 pax IDR 2,125,000 (Hiace); 9 pax IDR 2,070,000</li><li>Pick-up and drop-off in Jakarta/Kertajati available for an extra fee per person by group size</li><li>Minimum 2 participants; hotel rates are dynamic</li><li>Cancellation by the booker after payment: the deposit is not refundable</li><li>Insurance is not included; weather and natural disasters are beyond our responsibility</li></ul>"
+    },
+    "4d3n-motogp-thailand": {
+        "name": "4D3N MotoGP Thailand",
+        "dates_label": "5 – 8 March 2027",
+        "itinerary": [
+            {
+                "title": "ARRIVAL IN BANGKOK",
+                "text": "Visit a honey and dried-food shop, cruise the Chao Phraya river by tourist boat, Wat Arun, ICONSIAM, then a Halal Riverside Cruise dinner and hotel check-in.",
+                "hotel": "Almaz BKK 3* / Almeroz BKK 4*"
+            },
+            {
+                "title": "BANGKOK – KHAO YAI – KORAT",
+                "text": "The Erawadee herbal shop, then Khao Yai: Primo Piazza, Toscana Valley, PB Valley Grape Farm, the Chocolate Factory, Hokkaido Park and the Banmai Chaynam Museum, then about 1 hour to Korat.",
+                "hotel": "Aisana Korat 3* / Kantary Korat 4*"
+            },
+            {
+                "title": "BURIRAM MOTOGP",
+                "text": "A full day at the Buriram International Circuit watching the Moto3 final (19 laps), Moto2 (22 laps) and MotoGP (26 laps) from the side stand. Lunch at the circuit is at your own cost, then back to Bangkok.",
+                "hotel": "Almaz BKK 3* / Almeroz BKK 4*"
+            },
+            {
+                "title": "BANGKOK – DEPARTURE",
+                "text": "Breakfast, some free time before check-out, then a transfer to the airport.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "3 nights in a star-rated hotel as per the programme",
+            "Meals as per the itinerary",
+            "Private transport",
+            "Entrance tickets as per the programme",
+            "MotoGP side-stand ticket",
+            "Indonesian-speaking tour guide",
+            "1 bottle of mineral water per person per day",
+            "Guide and driver tipping",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "International return flights",
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Optional tour fees",
+            "Travel document fees such as a passport",
+            "Travel insurance",
+            "Public holiday / high season surcharge"
+        ],
+        "terms": "<ul><li>Price per person, 3* hotels (Almaz Bangkok, Aisana Korat): 2–3 pax IDR 16,900,000; 4–6 pax IDR 12,600,000; 7–10 pax IDR 11,600,000; 11–14 pax IDR 12,100,000; single supplement IDR 2,850,000</li><li>Price per person, 4* hotels (Almeroz Bangkok, Kantary Korat): 2–3 pax IDR 17,700,000; 4–6 pax IDR 13,600,000; 7–10 pax IDR 12,450,000; 11–14 pax IDR 13,050,000; single supplement IDR 3,600,000</li><li>Minimum 2 participants</li><li>Deposit IDR 8,000,000 per person with the flight ticket and a passport photo (valid at least 6 months); non-refundable</li><li>Full payment at the latest 30 days before departure</li><li>Cancellation: 50% (30–20 days before) plus penalty; 100% (19 days before)</li><li>Hotel rates are dynamic and may change with occupancy and group size</li></ul>"
+    },
+    "5d4n-bangkok-pattaya-kanchanaburi": {
+        "name": "5D4N Bangkok Pattaya Kanchanaburi",
+        "dates_label": "1 November 2026 – 31 March 2027",
+        "itinerary": [
+            {
+                "title": "ARRIVAL IN BANGKOK",
+                "text": "Airport pick-up, transfer to the hotel and an overnight stay in Bangkok.",
+                "hotel": "Hotel Bangkok sesuai pilihan"
+            },
+            {
+                "title": "BANGKOK – PATTAYA",
+                "text": "Honey Bee Farm, Sweet Destination, a bus tour of the Valley of Dinosaurs, Nongnooch Village with culture and elephant shows (buffet lunch), Laser Buddha Hill, the Erawadee Herb Shop, Pattaya Beach and dinner. Optional: a cabaret show.",
+                "hotel": "Hotel Pattaya sesuai pilihan"
+            },
+            {
+                "title": "PATTAYA – BANGKOK",
+                "text": "Gems Gallery with a mini train ride, a souvenir centre, Platinum Fashion Mall, Wat Arun, a boat to ICONSIAM and SookSiam Floating Market, then the evening at Asiatique (dinner at your own cost).",
+                "hotel": "Hotel Bangkok sesuai pilihan"
+            },
+            {
+                "title": "BANGKOK – KANCHANABURI – BANGKOK",
+                "text": "Kanchanaburi Skywalk, the Great Buddha at Wat Tham Khao Laem, a train to the Tham Krasae bridge and cave (lunch box), Kanchanaburi Safari Park with a safari bus, Wat Tham Suea, then back to Bangkok.",
+                "hotel": "Hotel Bangkok sesuai pilihan"
+            },
+            {
+                "title": "BANGKOK – DEPARTURE",
+                "text": "Breakfast, free time, then a transfer to the airport.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Join trip / SIC (minimum 2 participants)",
+            "3 nights in Bangkok and 1 night in Pattaya, breakfast included",
+            "Tour programme and meals as per the itinerary",
+            "Tour guide",
+            "1 bottle of drinking water per person per day",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "International return flights",
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Optional tour fees",
+            "Document fees such as passport and visa",
+            "Travel insurance",
+            "High season surcharge",
+            "Driver and guide tipping USD 25 per person"
+        ],
+        "terms": "<ul><li>Price per person (twin / single / child 2–11 without extra bed): standard hotels IDR 4,400,000 / 5,500,000 / 4,500,000; 4,600,000 / 5,900,000 / 4,500,000; 4,900,000 / 6,400,000 / 4,500,000; 5,200,000 / 6,800,000 / 4,500,000; 5,400,000 / 7,550,000 / 4,900,000; 5,950,000 / 8,450,000 / 4,900,000; 7,050,000 / 10,900,000 / 4,900,000 (higher hotel category each step)</li><li>Valid 1 November 2026 – 31 March 2027. Blackout: 10–13 Dec 2026; 22 Dec 2026 – 5 Jan 2027; Chinese New Year 3–9 Feb 2027</li><li>Infants under 2 travel free</li><li>Deposit IDR 5,000,000 per person, non-refundable; full payment 30 days before departure</li><li>Cancellation: 30% (60–46 days), 50% (45–30 days), 100% (under 30 days)</li></ul>"
+    },
+    "8d7n-highlight-taiwan-round-island-tour": {
+        "name": "8D7N Highlight Taiwan Round Island Tour",
+        "dates_label": "August 2026 – March 2027, every Thursday",
+        "itinerary": [
+            {
+                "title": "ARRIVAL IN TAIWAN",
+                "text": "Met at Taoyuan airport and taken to the hotel in Taipei.",
+                "hotel": "TPE Hotel Cloud / setaraf"
+            },
+            {
+                "title": "TAIPEI – YILAN – HUALIEN",
+                "text": "Shifen Waterfall and sky lanterns, Sanxing Green Onion Farm (DIY green onion pie), Nantian Nanfang'ao Temple, Dongdamen Night Market.",
+                "hotel": "Li Shiuan Hotel / setaraf"
+            },
+            {
+                "title": "HUALIEN – TAITUNG",
+                "text": "Taroko National Park, the Dakili Indigenous Tribe House, Chishang Mr. Brown Avenue and the Chishang Lunchbox Museum.",
+                "hotel": "Toyugi Hot Spring Resort / setaraf"
+            },
+            {
+                "title": "TAITUNG – KAOHSIUNG",
+                "text": "Duoliang Station, the Taimali Sakuragi crossing, the South Link Highway, Meinong Folk Village, Pier-2 Art Center, Dagang Bridge and Kaohsiung Night Market.",
+                "hotel": "FX INN Kaohsiung / setaraf"
+            },
+            {
+                "title": "KAOHSIUNG – NANTOU – TAICHUNG",
+                "text": "The Aboriginal Products Center, a Sun Moon Lake boat tour, Wenwu Temple, then Taichung Night Market.",
+                "hotel": "Taichung Stay Hotel / setaraf"
+            },
+            {
+                "title": "TAICHUNG – TAIPEI",
+                "text": "The Handicraft Center, the National Gift Tea Experience Center, a souvenir shop, the Pearl Promotion Center and free time in Ximending.",
+                "hotel": "Hotel Cloud / setaraf"
+            },
+            {
+                "title": "FREE DAY TAIPEI",
+                "text": "A free day without vehicle or guide.",
+                "hotel": "Hotel Cloud / setaraf"
+            },
+            {
+                "title": "DEPARTURE",
+                "text": "Free time until the transfer to Taoyuan airport.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "7 nights in star-rated hotels as per the programme",
+            "Meals as per the itinerary",
+            "Airport transfers in and out (SIC)",
+            "Transport and tours as scheduled (seat in coach)",
+            "Entrance tickets as per the programme",
+            "Mandarin-speaking local guide during tours"
+        ],
+        "excludes": [
+            "International return flights",
+            "Mandatory fees, entrance tickets and optional tours (bought through the guide)",
+            "Visa and passport fees",
+            "Travel insurance",
+            "Peak-season date surcharges",
+            "Tipping NTD 700 per person"
+        ],
+        "terms": "<ul><li>Price per person: twin/triple IDR 15,100,000; single IDR 21,750,000; child 2–11 (1 adult + 1 child) IDR 15,100,000; extra bed IDR 13,050,000; no bed IDR 9,500,000</li><li>Surcharge per person: 24 Sep, 8 Oct, 22 Oct IDR 400,000; 24 Dec and 31 Dec IDR 2,100,000; 25 Feb 2027 IDR 400,000. Blackout 4 Feb 2027</li><li>The guide is available during city tours only; not valid for China and Taiwan passport holders</li><li>Deposit IDR 5,000,000 per person with the flight ticket; non-refundable</li></ul>"
+    },
+    "7d6n-adventure-taiwan-alishan-trip": {
+        "name": "7D6N Adventure Taiwan Alishan Trip",
+        "dates_label": "August 2026 – March 2027, every Sunday",
+        "itinerary": [
+            {
+                "title": "ARRIVAL IN TAIWAN",
+                "text": "Met at Taoyuan airport and taken to the hotel in Taipei.",
+                "hotel": "TPE Hotel Cloud / setaraf"
+            },
+            {
+                "title": "TAIPEI – TAICHUNG",
+                "text": "Chungshe Tourist Flower Market, optional fruit picking, the Gaomei Wetlands and Taichung Night Market.",
+                "hotel": "Taichung Stay Hotel / setaraf"
+            },
+            {
+                "title": "TAICHUNG – CHIAYI – ALISHAN",
+                "text": "Alishan National Forest Recreation Area, the Eternity Suspension Bridges, mochi pounding and night stargazing.",
+                "hotel": "Long Yun Leisure Farm / setaraf"
+            },
+            {
+                "title": "CHIAYI – NANTOU – SUN MOON LAKE",
+                "text": "Hinoki Village, a Sun Moon Lake boat tour and the Xiangshan Visitor Center.",
+                "hotel": "Einhan Resort / setaraf"
+            },
+            {
+                "title": "NANTOU – CHANGHUA – HSINCHU",
+                "text": "The Aboriginal Products Center, Lukang Old Town, Old Street and Osmanthus Alley Artist Village, Hsinchu City God Temple Old Street.",
+                "hotel": "Xinshe Hotel Hsinchu / setaraf"
+            },
+            {
+                "title": "HSINCHU – TAIPEI",
+                "text": "The Handicrafts Center, pineapple cake DIY, the Pearl Cultivation Center, the National Gift Tea Experience Center and Ximending.",
+                "hotel": "Hotel Cloud / setaraf"
+            },
+            {
+                "title": "DEPARTURE",
+                "text": "Free time until the transfer to Taoyuan airport.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "6 nights in star-rated hotels as per the programme",
+            "Meals as per the itinerary",
+            "Airport transfers in and out (SIC)",
+            "Transport and tours as scheduled (seat in coach)",
+            "Entrance tickets as per the programme",
+            "Mandarin-speaking local guide during tours"
+        ],
+        "excludes": [
+            "International return flights",
+            "Mandatory fees, entrance tickets and optional tours (bought through the guide)",
+            "Visa and passport fees",
+            "Travel insurance",
+            "Peak-season date surcharges",
+            "Tipping NTD 700 per person"
+        ],
+        "terms": "<ul><li>Price per person: twin/triple IDR 14,400,000; single IDR 19,500,000; child 2–11 (1 adult + 1 child) IDR 14,400,000; extra bed IDR 12,350,000; no bed IDR 9,300,000</li><li>Surcharge per person: 20 Sep, 27 Sep, 4 Oct, 25 Oct IDR 500,000; 20 Dec IDR 2,100,000; 27 Dec IDR 3,800,000; 28 Feb 2027 IDR 350,000. Blackout 7 Feb 2027</li><li>The guide is available during city tours only; not valid for China and Taiwan passport holders</li><li>Deposit IDR 5,000,000 per person with the flight ticket; non-refundable</li></ul>"
+    },
+    "5d3n-super-sale-korea-nami-halal": {
+        "name": "5D3N Super Sale Korea Nami Halal",
+        "dates_label": "January 2027: 6, 13, 20, 27; February 2027: 6, 13, 17, 27; March 2027: 20",
+        "itinerary": [
+            {
+                "title": "JAKARTA – INCHEON",
+                "text": "Meet at Soekarno-Hatta Terminal 3 for the night flight CGK 21:50 to Incheon on T'way.",
+                "hotel": ""
+            },
+            {
+                "title": "INCHEON – NAMI ISLAND – SEOUL",
+                "text": "The Soyanggang Sky Walk (Korea's longest glass bridge), Nami Island, the COEX Mall Byeolmadang Library, then hotel check-in.",
+                "hotel": "L'art Hotel 3* / setaraf"
+            },
+            {
+                "title": "SEOUL CITY TOUR",
+                "text": "Gyeongbokgung Palace, the Blue House, the National Folk Museum, ginseng and cosmetics outlets, the Itaewon Grand Mosque, Itaewon Street and Hongdae.",
+                "hotel": "L'art Hotel 3* / setaraf"
+            },
+            {
+                "title": "SEOUL CITY TOUR",
+                "text": "Red Pine and Amethyst shops, N Seoul Tower by EV bus, gimbap making and hanbok wearing, then shopping in Myeongdong.",
+                "hotel": "L'art Hotel 3* / setaraf"
+            },
+            {
+                "title": "INCHEON – JAKARTA",
+                "text": "Shopping at a local supermarket, then to Incheon airport; fly back to Jakarta via Kuala Lumpur (MH).",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "CGK–ICN–CGK flights with T'way Airlines, international tax and fuel surcharge (subject to change)",
+            "20 kg baggage subject to airline rules",
+            "Local 3* hotel or similar",
+            "Tour coach and entrance tickets",
+            "Tour programme and meals as per the itinerary",
+            "Tour guide",
+            "Tour leader",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Excess baggage fees",
+            "Customs duty on goods in Indonesia and the countries visited",
+            "Travel document fees such as a passport",
+            "Extra cost for a single room (single supplement)",
+            "Additional tours outside the programme (optional tours)",
+            "Korea group visa (if eligible) IDR 600,000 per person; individual visa IDR 1,350,000 per person",
+            "Group travel insurance IDR 170,000 per person (minimum 10 participants)",
+            "Tipping for tour leader, guide and driver IDR 700,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: January (6, 13, 20, 27) adult twin share IDR 13,150,000, no bed IDR 12,600,000; February and March (6, 13, 17, 27 Feb; 20 Mar) IDR 12,400,000, no bed IDR 11,900,000; single supplement IDR 4,150,000</li><li>Minimum departure 15 adult participants</li><li>Deposit IDR 6,000,000 per person plus visa fee; non-refundable</li><li>Full payment at the latest 30 days before departure</li><li>Cancellation: 50% (35–16 days before), 100% (15–1 days before)</li><li>Airport tax and fuel surcharge may change at any time</li></ul>"
+    },
+    "9d7n-spring-korea-seoul-busan-jeonju": {
+        "name": "9D7N Spring Korea Seoul Busan Jeonju",
+        "dates_label": "7 March 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA – INCHEON",
+                "text": "Meet at Soekarno-Hatta for the night flight CGK 21:50 (TW156) to Incheon.",
+                "hotel": ""
+            },
+            {
+                "title": "INCHEON – BUSAN",
+                "text": "By coach to Busan: Gamcheon Culture Village, BIFF Square and Gukje Market.",
+                "hotel": "Almond Hotel / setaraf"
+            },
+            {
+                "title": "BUSAN – JEONJU",
+                "text": "The Songdo Suspension Bridge, the Haeundae Blue Line Park train, Haedong Yonggungsa Temple, the Lotte Premium Outlet, then on to Jeonju.",
+                "hotel": "Jazz Around Hotel / setaraf"
+            },
+            {
+                "title": "JEONJU – SUWON",
+                "text": "Jeonju Hanok Village in hanbok, Suwon Fortress and the Suwon Starfield Library.",
+                "hotel": "Korea Tourist Hotel / setaraf"
+            },
+            {
+                "title": "SUWON – NAMI ISLAND – SEOUL",
+                "text": "Nami Island, Namsan Hanok Village and Dongdaemun Market.",
+                "hotel": "Anyang Samwon Hotel / setaraf"
+            },
+            {
+                "title": "SEOUL",
+                "text": "Ginseng, cosmetics and DFS shops, Gyeongbok Palace, the Blue House, N Seoul Tower by public bus and Myeongdong.",
+                "hotel": "Local Hotel 3* / setaraf"
+            },
+            {
+                "title": "SEOUL",
+                "text": "Red Pine and Amethyst showcases, kimbap making, a skin-care device experience, Hongdae and the Gimpo Hyundai Outlet.",
+                "hotel": "Anyang Samwon Hotel / setaraf"
+            },
+            {
+                "title": "FREE DAY SEOUL",
+                "text": "A free day without bus or guide.",
+                "hotel": "Anyang Samwon Hotel / setaraf"
+            },
+            {
+                "title": "INCHEON – JAKARTA",
+                "text": "Souvenir shopping, then to Incheon airport: ICN 14:50 – CGK 20:10 (TW155).",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Economy return flights (non-refundable, non-endorsable, non-reroutable)",
+            "Baggage subject to airline rules",
+            "Hotels on a twin-sharing basis",
+            "Tour programme, transport and meals as per the itinerary",
+            "Group travel insurance (maximum age 69)",
+            "Korea group visa (travel with the group both ways)",
+            "Tour guide and tour leader",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Excess baggage fees",
+            "Customs duty on goods in Indonesia and the countries visited",
+            "Travel document fees such as a passport",
+            "Extra cost for a single room (single supplement)",
+            "Additional tours outside the programme (optional tours)",
+            "International airport tax and fuel surcharge IDR 3,000,000 (subject to change)",
+            "Five required shops: ginseng USD 60, Red Pine USD 60, cosmetics USD 40, DFS USD 40, Amethyst USD 40 per person if not visited",
+            "Tipping for tour leader, guide and driver IDR 1,000,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: adult/child with extra bed IDR 21,400,000; child no bed IDR 21,100,000; single supplement IDR 7,950,000</li><li>Minimum departure 25 adult participants</li><li>Deposit IDR 7,000,000 per person; full payment at the latest 30 days before departure</li><li>Participants not eligible for the group visa apply for an individual visa at IDR 1,500,000 per person</li></ul>"
+    },
+    "11d8n-specta-yunnan-balagezong-shangrila": {
+        "name": "11D8N Specta Yunnan Balagezong Shangrila + Yulong Snow Mountain & Royal Banquet",
+        "dates_label": "7 March 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA",
+                "text": "Meet at Soekarno-Hatta airport for the flight to Shenzhen.",
+                "hotel": ""
+            },
+            {
+                "title": "JAKARTA – SHENZHEN – KUNMING",
+                "text": "CGK 01:50 – SZX 08:05 (ZH162), then SZX 12:50 – KMG 15:20 (ZH9455). Jinma Biji Square and Nanping Pedestrian Street.",
+                "hotel": "Kunming Wiju Golden Eagle / Ramada Encore / setaraf"
+            },
+            {
+                "title": "KUNMING – DALI",
+                "text": "Dali Ideal Land (China's Santorini) by electric shuttle, afternoon tea, Dali Ancient Town and Foreigner Street.",
+                "hotel": "Dali Vienna Hotel / setaraf"
+            },
+            {
+                "title": "DALI – LIJIANG",
+                "text": "The Erhai Ecological Corridor, S Bay and the Erhai Music Car Tour, then Lijiang Ancient Town and Sifang Street.",
+                "hotel": "Lijiang Kerry Days Inn / setaraf"
+            },
+            {
+                "title": "LIJIANG",
+                "text": "Yulong Snow Mountain with the glacier cable car, Ganhaizi, the Baishui River, Blue Moon Valley, the Impression of Lijiang show and a Royal Banquet dinner.",
+                "hotel": "Lijiang Kerry Days Inn / setaraf"
+            },
+            {
+                "title": "LIJIANG – BALAGEZONG",
+                "text": "Tiger Leaping Gorge with escalators, then on to Balagezong, stopping at the Napa Lake viewing platform.",
+                "hotel": "Tibetan-style Eco-lodge / setaraf"
+            },
+            {
+                "title": "BALAGEZONG – SHANGRI-LA",
+                "text": "Balagezong Grand Canyon, Bala Village, Dukezong Ancient City and Guishan Park with the world's largest prayer wheel.",
+                "hotel": "The Shangri-La Shu Jin Mu Yun / setaraf"
+            },
+            {
+                "title": "SHANGRI-LA – DALI",
+                "text": "Songzanlin Monastery (Mini Potala) and the famous prayer flags, then to Dali.",
+                "hotel": "Dali Vienna Hotel / setaraf"
+            },
+            {
+                "title": "DALI – KUNMING",
+                "text": "A second-class bullet train to Kunming, Daguan Tower Park and Park 1903.",
+                "hotel": "Kunming Days Inn by Wyndham / setaraf"
+            },
+            {
+                "title": "KUNMING – SHENZHEN – JAKARTA",
+                "text": "KMG 13:15 – SZX 15:15 (ZH9454), SZX 20:55 – CGK 00:55 (ZH161).",
+                "hotel": ""
+            },
+            {
+                "title": "JAKARTA",
+                "text": "Arrival in Jakarta.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Shenzhen Airlines economy flights (non-endorsable, non-refundable, non-reroutable)",
+            "23 kg baggage plus 7 kg hand carry",
+            "Hotels on a twin-sharing basis",
+            "Tour programme, transport and meals as per the itinerary",
+            "Entrance tickets",
+            "Group travel insurance (up to age 69)",
+            "No required shops, though the guide sells Yunnan herbs and snacks on the coach",
+            "Tour leader from Indonesia",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Excess baggage fees",
+            "Customs duty on goods in Indonesia and the countries visited",
+            "Travel document fees such as a passport",
+            "Extra cost for a single room (single supplement)",
+            "Additional tours outside the programme (optional tours)",
+            "Airport tax and fuel surcharge IDR 2,900,000 (subject to change)",
+            "China group visa IDR 980,000 per person; surcharge IDR 480,000 per person without the group visa",
+            "Tipping for tour leader, guide and driver IDR 1,100,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: adult/child with extra bed IDR 28,800,000; child no bed and infant (max 2 years) IDR 28,300,000; single supplement IDR 5,900,000</li><li>Minimum departure 25 adults; this product cannot be extended</li><li>Down payment IDR 8,000,000 per person (high season), non-refundable; full payment 30 days before departure</li><li>Insurance for ages 70–74 costs IDR 80,000 extra; ages 75–82 IDR 160,000 extra</li></ul>"
+    },
+    "11d9n-fantastic-jiuzhaigou-bipenggou-fenghuang-zhangjiajie": {
+        "name": "11D9N Fantastic Jiuzhaigou Bipenggou + Fenghuang Zhangjiajie",
+        "dates_label": "January: 21; April: 6, 20; May: 18; June: 1, 8 (2027)",
+        "itinerary": [
+            {
+                "title": "JAKARTA – CHENGDU",
+                "text": "CGK 23:05 – TFU 05:45 (CA476); meet your tour leader at the airport.",
+                "hotel": ""
+            },
+            {
+                "title": "CHENGDU – JIUZHAIGOU",
+                "text": "Kuanzhai Alleys, then a high-speed train (second class) to Jiuzhaigou.",
+                "hotel": "Yishang Plus Jiuzhaigou / setaraf"
+            },
+            {
+                "title": "JIUZHAIGOU",
+                "text": "A full day at the Jiuzhaigou Scenic Area by eco bus. Optional: Tibetan Mystery Song & Dance.",
+                "hotel": "Yishang Plus Jiuzhaigou / setaraf"
+            },
+            {
+                "title": "JIUZHAIGOU – LIXIAN",
+                "text": "By coach to Lixian with a photo stop at Songpan Ancient City. There are no triple rooms in Lixian (single supplement IDR 500,000 per night).",
+                "hotel": "Gulgou Hot Spring Resort / setaraf"
+            },
+            {
+                "title": "LIXIAN – BIPENGGOU – DUJIANGYAN",
+                "text": "The Bipenggou Scenic Area by electric cart, the Nanqiao Bridge and the Blue Tears phenomenon at Dujiangyan.",
+                "hotel": "Yuelanli S Hotel / setaraf"
+            },
+            {
+                "title": "DUJIANGYAN – CHENGDU",
+                "text": "Panda Valley, Chunxi Road, IFS and Taikoo Li.",
+                "hotel": "Holiday Inn Express Chengdu / setaraf"
+            },
+            {
+                "title": "CHENGDU – CHANGSHA – FENGHUANG",
+                "text": "Fly to Changsha, then on to Fenghuang Ancient Town: the Tuojiang River, Wanming Pagoda, Rainbow Bridge, stilt houses and Slate Street.",
+                "hotel": "Allin Hotel / setaraf"
+            },
+            {
+                "title": "FENGHUANG – ZHANGJIAJIE",
+                "text": "By coach to Zhangjiajie, Tianmen Mountain by cable car and Tianmen Cave. Optional: Tianmen Fox Fairy Show.",
+                "hotel": "Licheng Yunji Hotel / setaraf"
+            },
+            {
+                "title": "ZHANGJIAJIE",
+                "text": "Zhangjiajie National Forest Park: the Bailong Elevator, First Bridge Under the Heaven, Avatar Peak and Gold Whip Stream.",
+                "hotel": "Licheng Yunji Hotel / setaraf"
+            },
+            {
+                "title": "ZHANGJIAJIE – CHANGSHA",
+                "text": "Zhangjiajie Grand Canyon (glass bridge), then a coach to Changsha: Changsha IFS, Huangxing Road and Pozi Street.",
+                "hotel": "Mingfa Xiangjiang Hotel / setaraf"
+            },
+            {
+                "title": "CHANGSHA – BEIJING – JAKARTA",
+                "text": "Flight home PEK 15:40 – CGK 22:30 (CA977).",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Air China economy flights (non-endorsable, non-refundable, non-reroutable)",
+            "23 kg baggage plus 5 kg hand carry",
+            "Hotels on a twin-sharing basis",
+            "Tour programme, transport and meals as per the itinerary",
+            "1 bottle of mineral water per person per day",
+            "Tour leader from Indonesia",
+            "Required shop visits (tea, foot spa, latex, jewellery, silk)",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Excess baggage fees",
+            "Customs duty on goods in Indonesia and the countries visited",
+            "Travel document fees such as a passport",
+            "Extra cost for a single room (single supplement)",
+            "Additional tours outside the programme (optional tours)",
+            "Airport tax and fuel surcharge IDR 4,800,000 (subject to change)",
+            "China group visa IDR 980,000 per person; surcharge IDR 480,000 per person without the group visa",
+            "Travel insurance",
+            "Optional tours (estimates): Tianmen Fox Fairy Show RMB 400; Zhangjiajie 72 Miracle Building RMB 250; Jiuzhaigou Tibetan Mystery Song & Dance + Dream Back to Qingcheng RMB 480",
+            "Tipping for tour leader, guide and driver IDR 1,300,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: Jan, Apr, Jun adult/child extra bed IDR 15,950,000, child no bed IDR 15,650,000; May IDR 17,000,000, no bed IDR 16,250,000; single supplement IDR 4,850,000</li><li>Minimum departure 24 adults; this product cannot be extended</li><li>Down payment IDR 5,000,000 per person (high season), non-refundable; full payment 30 days before departure</li></ul>"
+    },
+    "12d9n-holyland-jerusalem-mesir-petra": {
+        "name": "12D9N Holyland Jerusalem Egypt Petra",
+        "dates_label": "10 January and 10 February 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA",
+                "text": "Meet at Soekarno-Hatta Terminal 3.",
+                "hotel": ""
+            },
+            {
+                "title": "CAIRO",
+                "text": "Arrive in Cairo, St. Simon the Tanner Church on Mokattam hill.",
+                "hotel": "Hotel Cairo bintang 4/5"
+            },
+            {
+                "title": "OLD CITY CAIRO",
+                "text": "The Giza Pyramids and Sphinx, Ben Ezra Synagogue, Abu Serga Church, the Hanging Church and a papyrus institute. Optional: Nile cruise dinner.",
+                "hotel": "Hotel Cairo bintang 4/5"
+            },
+            {
+                "title": "CAIRO – SINAI – DAHAB",
+                "text": "Past the Suez Canal to St. Catherine at the foot of Mount Sinai; climb or camel ride (optional), then overnight in Dahab.",
+                "hotel": "Hotel Dahab"
+            },
+            {
+                "title": "DAHAB – TABA – BETHLEHEM",
+                "text": "Cross the Taba border into Israel, a photo stop at Sodom and Gomorrah, then on to Bethlehem.",
+                "hotel": "Hotel Bethlehem"
+            },
+            {
+                "title": "BETHLEHEM – JERUSALEM",
+                "text": "The Church of the Nativity and Shepherds' Field, Mount Zion (David's Tomb, the Upper Room, St. Peter in Gallicantu), the Mount of Olives, Dominus Flevit and Gethsemane.",
+                "hotel": "Hotel Bethlehem"
+            },
+            {
+                "title": "JERUSALEM – OLD CITY – QUMRAN – DEAD SEA",
+                "text": "St. Anne's Church and the Pool of Bethesda, the Via Dolorosa, the Holy Sepulchre, the Western Wall, Zacchaeus' sycamore in Jericho, Qumran and the Dead Sea.",
+                "hotel": "Hotel Jerusalem"
+            },
+            {
+                "title": "JERUSALEM – HAIFA – TIBERIAS",
+                "text": "Haifa (Stella Maris on Mount Carmel, the Bahá'í Gardens), Nazareth (Church of the Annunciation) and Cana, then on to Tiberias.",
+                "hotel": "Hotel Tiberias"
+            },
+            {
+                "title": "TIBERIAS – MOUNT TABOR – JORDAN",
+                "text": "The Mount of Beatitudes, the Primacy of Peter, Tabgha, Capernaum, a boat on the Sea of Galilee, Mount Tabor and the Jordan River, then to Amman.",
+                "hotel": "Hotel Amman"
+            },
+            {
+                "title": "AMMAN – PETRA – AMMAN",
+                "text": "A full day at Petra, one of the seven wonders of the world.",
+                "hotel": "Hotel Amman"
+            },
+            {
+                "title": "AMMAN – NEBO",
+                "text": "Madaba (mosaics) and Mount Nebo, then to the airport for the flight to Jakarta.",
+                "hotel": ""
+            },
+            {
+                "title": "ARRIVAL IN JAKARTA",
+                "text": "Arrival in Jakarta.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Economy-class international flights",
+            "Meals as per the itinerary",
+            "4* and 5* hotels, 2 per room (a triple room for a family of three, with no reduction)",
+            "Israel, Jordan and Egypt visas",
+            "Group travel insurance by Zurich",
+            "Tipping for tour leader, local guide, driver and waitress",
+            "Accompanying priest/pastor",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as minibar, telephone, room service, laundry and meals outside the programme",
+            "Optional tours: camel ride USD 40; Nile cruise (one way) USD 45",
+            "Excess baggage fees",
+            "Single supplement USD 750",
+            "High season surcharge USD 300",
+            "Extra insurance of USD 30 for participants over 69"
+        ],
+        "terms": "<ul><li>Price per person twin/triple IDR 56,350,000; minimum departure 30 adults</li><li>Registration with a deposit of IDR 10,000,000 (non-refundable) at the latest 45 days before departure; full payment at the latest 45 days before departure</li><li>Passport valid at least 6 months after the return date</li><li>Cancellation: 50% (D-30), 60% (D-20), 70% (D-10), 100% (D-7)</li><li>A participant who falls ill may postpone departure by up to 6 months (administration fee USD 150 per person)</li></ul>"
+    },
+    "8d5n-holyland-jerusalem": {
+        "name": "8D5N Holyland Jerusalem",
+        "dates_label": "January – December 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA",
+                "text": "Meet at Soekarno-Hatta Terminal 3.",
+                "hotel": ""
+            },
+            {
+                "title": "TEL AVIV – HAIFA – TIBERIAS",
+                "text": "The Caesarea Aqueduct, Haifa and the Bahá'í Gardens, Stella Maris Church on Mount Carmel, then on to Tiberias.",
+                "hotel": "Hotel Tiberias bintang 4"
+            },
+            {
+                "title": "TIBERIAS – GALILEE – CAPERNAUM – MOUNT TABOR",
+                "text": "The Mount of Beatitudes, Tabgha, the Primacy of Peter, Capernaum, a boat on the Sea of Galilee and Mount Tabor.",
+                "hotel": "Hotel Tiberias bintang 4"
+            },
+            {
+                "title": "TIBERIAS – NAZARETH – JERUSALEM – BETHLEHEM",
+                "text": "Yardenit on the Jordan River, the Church of the Annunciation in Nazareth, Cana, Mount Zion and the Western Wall.",
+                "hotel": "Hotel Bethlehem bintang 4"
+            },
+            {
+                "title": "BETHLEHEM – MOUNT OF OLIVES",
+                "text": "The Shepherds' Field and the Church of the Nativity, then the Mount of Olives: the Ascension chapel, the Pater Noster Church, Dominus Flevit and Gethsemane.",
+                "hotel": "Hotel Bethlehem bintang 4"
+            },
+            {
+                "title": "OLD CITY – BETHANY – QUMRAN – DEAD SEA",
+                "text": "St. Anne's Church, the Pool of Bethesda, the Via Dolorosa, the Holy Sepulchre, Jericho, Bethany, Qumran and the Dead Sea.",
+                "hotel": "Hotel Bethlehem bintang 4"
+            },
+            {
+                "title": "JERUSALEM – TEL AVIV",
+                "text": "To Ben Gurion airport, flight home via Dubai/Abu Dhabi/Turkey/Doha.",
+                "hotel": ""
+            },
+            {
+                "title": "ARRIVAL IN JAKARTA",
+                "text": "Arrival in Jakarta.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Economy-class international flights",
+            "23/30 kg checked baggage plus 7 kg cabin",
+            "Meals as per the itinerary",
+            "4* hotels, 2 per room (a triple room for a family of three, with no reduction)",
+            "Israel visa",
+            "Accompanying priest/pastor",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Optional tours outside the programme",
+            "Airport tax and fuel surcharge USD 150",
+            "Standard tipping for tour leader, local guide, driver, waiters and hotel porters USD 98",
+            "Single supplement USD 500",
+            "Accommodation in Jakarta for participants from outside Jakarta",
+            "Group travel insurance by Zurich USD 32 (under 69) and USD 62 (over 69); an extra USD 100 for participants under 25",
+            "High season surcharge USD 300 for Eid, school holidays and Christmas"
+        ],
+        "terms": "<ul><li>Price per person twin/triple IDR 40,800,000; minimum departure 25 adults</li><li>Registration with a deposit of IDR 10,000,000 (non-refundable); full payment at the latest 45 days before departure</li><li>Passport valid at least 6 months after the return date</li><li>Departures 2027: 2 Jan, 11 Feb, 10 Mar, 25 Mar*, 15 Apr, 29 Apr, 1 May, 14 May, 19/20* Jun, 2* Jul, 29 Jul, 12 Aug, 2 Sep, 23 Sep, 5 Oct, 23 Oct, 10 Nov, 2/3 Dec</li></ul>"
+    },
+    "10d7n-uk-scotland-ireland-winter-season": {
+        "name": "10D7N UK + Scotland + Ireland Winter Season",
+        "dates_label": "January: 20, 27; February: 1, 12 (2027)",
+        "itinerary": [
+            {
+                "title": "JAKARTA – LONDON",
+                "text": "Meet 4 hours before departure at Soekarno-Hatta; fly to London on Etihad/Qatar or similar with a transit.",
+                "hotel": ""
+            },
+            {
+                "title": "LONDON – OXFORD – BICESTER",
+                "text": "Oxford City Centre and the Bicester Village outlet, then back to London.",
+                "hotel": "Ibis London Heathrow 3* / setaraf"
+            },
+            {
+                "title": "LONDON CITY TOUR",
+                "text": "Westminster Abbey, the London Eye, Big Ben, Tower Bridge and Buckingham Palace. Optional: Thames River Cruise.",
+                "hotel": "Ibis London Heathrow 3* / setaraf"
+            },
+            {
+                "title": "LONDON – LIVERPOOL – MANCHESTER",
+                "text": "Photo stops at Anfield and Old Trafford, and the Trafford Centre.",
+                "hotel": "AC Hotel Manchester Salford Quays / setaraf"
+            },
+            {
+                "title": "MANCHESTER – YORK – EDINBURGH",
+                "text": "York Minster, then Edinburgh: a photo stop at Edinburgh Castle and the City Centre.",
+                "hotel": "Holiday Inn Edinburgh Airport 4* / setaraf"
+            },
+            {
+                "title": "EDINBURGH – GLASGOW – BELFAST",
+                "text": "A Glasgow city tour, then the ferry from Cairnryan to Belfast (about 2.5 hours).",
+                "hotel": "Ibis Belfast 3* / setaraf"
+            },
+            {
+                "title": "BELFAST",
+                "text": "Belfast City Hall, Belfast Castle, the Giant's Causeway and The Dark Hedges.",
+                "hotel": "Ibis Belfast 3* / setaraf"
+            },
+            {
+                "title": "BELFAST – DUBLIN",
+                "text": "Temple Bar, Dublin City Centre and Dublin Mosque.",
+                "hotel": "Ibis Dublin / setaraf"
+            },
+            {
+                "title": "DUBLIN – JAKARTA",
+                "text": "Check-out and the flight back to Jakarta.",
+                "hotel": ""
+            },
+            {
+                "title": "ARRIVAL IN JAKARTA",
+                "text": "Arrival in Jakarta.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "International flights with Etihad/Qatar or similar",
+            "25/30 kg international baggage plus 7 kg cabin",
+            "3* and 4* hotels, twin/double",
+            "Breakfast at the hotel",
+            "Ferry tickets to Belfast",
+            "Private air-conditioned coach",
+            "Experienced tour leader from Jakarta",
+            "Video content by the tour leader"
+        ],
+        "excludes": [
+            "Extra cost for a single room",
+            "Lunch and dinner",
+            "UK visa IDR 4,250,000",
+            "Travel insurance IDR 1,550,000 (compulsory)",
+            "Optional tours (Thames River Cruise £25)",
+            "Tipping for tour leader and driver IDR 2,650,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: adult twin IDR 36,600,000; child no bed IDR 36,200,000; single supplement IDR 10,350,000</li><li>Minimum departure 30 adults; fixed group booking dates</li><li>Deposit DP 1 of IDR 3,000,000 (registration) following the programme scheme; no refund of the deposit if the participant cancels</li><li>If regular visa slots are full a prime-time fee of +IDR 1,000,000 per person applies; if prime time is full, apply-anywhere +IDR 3,000,000 per person</li><li>Passport valid at least 6 months after the return date</li></ul>"
+    },
+    "11d8n-explore-iceland-hunting-aurora-paris-tour": {
+        "name": "11D8N Explore Iceland + Hunting Aurora & Paris Tour",
+        "dates_label": "1 February 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA – PARIS",
+                "text": "Fly on Etihad/Qatar or similar via Abu Dhabi.",
+                "hotel": ""
+            },
+            {
+                "title": "PARIS CITY TOUR",
+                "text": "The Arc de Triomphe, the Eiffel Tower, the Louvre and Galeries Lafayette. Optional: a Seine river cruise.",
+                "hotel": "Ibis Paris La Défense Esplanade 3* / setaraf"
+            },
+            {
+                "title": "PARIS – REYKJAVIK",
+                "text": "Flight to Reykjavik, then aurora hunting at night (subject to weather and KP index).",
+                "hotel": "Reykjavik Hotel 3* / setaraf"
+            },
+            {
+                "title": "REYKJAVIK – HELLA",
+                "text": "The Golden Circle and Secret Lagoon: Gullfoss, Geysir and Thingvellir. Optional: the Blue Lagoon.",
+                "hotel": "Hotel Hella"
+            },
+            {
+                "title": "HELLA – SOUTH COAST / VIK",
+                "text": "The village of Vik, Black Beach, Skogafoss and Seljalandsfoss.",
+                "hotel": "South Coast Hotel 3* / setaraf"
+            },
+            {
+                "title": "SOUTH COAST / VIK",
+                "text": "The glacier lagoon, Diamond Beach and the Svínafellsjökull Glacier.",
+                "hotel": "Reykjavik Hotel 3* / setaraf"
+            },
+            {
+                "title": "VIK – REYKJAVIK",
+                "text": "Free time in Reykjavik; no coach or tour leader.",
+                "hotel": "Reykjavik Hotel / setaraf"
+            },
+            {
+                "title": "REYKJAVIK – ZURICH/MILAN",
+                "text": "Flight to Zurich or Milan (included) and hotel check-in.",
+                "hotel": "Ibis Milano Malpensa 3* / setaraf"
+            },
+            {
+                "title": "MILAN",
+                "text": "The Serravalle Designer Outlet, the Duomo di Milano and the Galleria Vittorio Emanuele II.",
+                "hotel": "Ibis Milano Malpensa 3* / setaraf"
+            },
+            {
+                "title": "MILAN – JAKARTA",
+                "text": "Check-out and the flight back to Indonesia.",
+                "hotel": ""
+            },
+            {
+                "title": "ARRIVAL IN JAKARTA",
+                "text": "Arrival in Jakarta.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "International flights with Etihad/Qatar or similar",
+            "Domestic flights: Paris – Reykjavik and Reykjavik – Milan",
+            "Aurora hunting in Iceland (no coach)",
+            "25/30 kg international baggage plus 7 kg cabin",
+            "3* hotels, twin/double",
+            "Breakfast at the hotel",
+            "Private air-conditioned coach",
+            "Experienced tour leader from Jakarta",
+            "Video content by the tour leader"
+        ],
+        "excludes": [
+            "Optional tours outside the programme",
+            "Extra cost for a single room",
+            "Lunch and dinner",
+            "Schengen visa IDR 3,850,000",
+            "Domestic flight baggage IDR 2,500,000 per person (20 kg)",
+            "Airport tax IDR 1,500,000",
+            "Travel insurance IDR 1,350,000 (compulsory)",
+            "Tipping for tour leader and driver IDR 2,350,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: adult twin IDR 47,150,000; child no bed IDR 46,700,000; single supplement IDR 11,500,000</li><li>Minimum departure 30 adults; fixed group booking dates</li><li>Deposit DP 1 of IDR 3,000,000 (registration); no refund of the deposit if the participant cancels</li><li>Passport valid at least 6 months after the return date</li></ul>"
+    },
+    "7d4n-eid-hot-deal-australia-sydney-melbourne": {
+        "name": "7D4N Eid Hot Deal Australia Sydney Melbourne",
+        "dates_label": "5, 7, 8, 9 March 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA – SYDNEY",
+                "text": "CGK 15:40 – KUL 18:50 (MH720), KUL 20:30 – SYD 07:55 (MH251). Meals on board.",
+                "hotel": ""
+            },
+            {
+                "title": "SYDNEY CITY TOUR",
+                "text": "The Opera House, The Rocks, Circular Quay, Mrs. Macquarie's Chair, Darling Harbour, Bondi Beach, Kings Cross, Rose Bay and The Gap.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "SYDNEY – BLUE MOUNTAINS",
+                "text": "Echo Point and the Three Sisters, Scenic World (Railway, Skyway, Cableway) and Leura Village.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "SYDNEY – MELBOURNE",
+                "text": "A domestic flight, then a Melbourne city tour: Parliament House, St Patrick's Cathedral, Captain Cook's Cottage, the MCG, Federation Square and Flinders Street Station.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "MELBOURNE – BALLARAT",
+                "text": "Ballarat Wildlife Park (kangaroos, koalas, wombats) and Sovereign Hill.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "MELBOURNE – DEPARTURE",
+                "text": "Queen Victoria Market, DFO South Wharf / Bourke Street Mall, then to the airport.",
+                "hotel": ""
+            },
+            {
+                "title": "ARRIVAL IN JAKARTA",
+                "text": "MEL 00:30 – KUL 05:45 (MH128), then on to Jakarta.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "International Jakarta – Sydney & Melbourne – Jakarta flights on Malaysia Airlines and economy domestic flights, taxes included (group ticket, fixed date, no extension)",
+            "Baggage subject to airline rules",
+            "3* hotels, twin/triple",
+            "Tour coach",
+            "Entrance tickets",
+            "Tour programme and meals as per the itinerary",
+            "Tour leader",
+            "Luggage tag",
+            "Travel insurance (up to age 82)",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Optional tours outside the programme",
+            "Extra cost for a single room",
+            "Australia multiple-entry visa IDR 3,900,000 per person",
+            "Additional travel insurance IDR 200,000 per person (recommended)",
+            "Tipping for tour leader and driver IDR 1,050,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: adult twin/triple and child with extra bed IDR 35,000,000; child no bed IDR 33,950,000; infant (under 23 months) IDR 7,200,000; single supplement IDR 9,500,000</li><li>Minimum departure 20 adults</li><li>Full payment for Australia routes at the latest D-31</li><li>If the Australian visa is rejected, cancellation fees apply as per the terms</li></ul>"
+    },
+    "9d7n-lebaran-holiday-complete-australia-movie-world": {
+        "name": "9D7N Lebaran Holiday Complete Australia with Movie World",
+        "dates_label": "4 March 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA – SYDNEY",
+                "text": "CGK 23:55 – SYD 09:45 (GA712), a direct Garuda Indonesia flight.",
+                "hotel": ""
+            },
+            {
+                "title": "SYDNEY CITY TOUR",
+                "text": "The Opera House, The Rocks, Circular Quay, Darling Harbour, Bondi Beach and The Gap.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "SYDNEY – BLUE MOUNTAINS",
+                "text": "Echo Point and the Three Sisters, Scenic World and Leura Village.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "SYDNEY – GOLD COAST",
+                "text": "A domestic flight; HOTA, Burleigh Beach, Narrowneck, Marina Mirage and Pacific Fair.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "MOVIE WORLD",
+                "text": "A full day at Movie World (entrance ticket included).",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "GOLD COAST – MELBOURNE",
+                "text": "A domestic flight; a Melbourne city tour: Parliament House, St Patrick's Cathedral, the MCG, Federation Square and Flinders Street Station.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "MELBOURNE – BALLARAT",
+                "text": "Ballarat Wildlife Park and Sovereign Hill.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "MELBOURNE FREE DAY",
+                "text": "A free day without guide, transport or tour leader.",
+                "hotel": "Hotel 3* / setaraf"
+            },
+            {
+                "title": "MELBOURNE – JAKARTA",
+                "text": "MEL 15:30 – CGK 19:45 (GA717).",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "International Jakarta – Sydney & Melbourne – Jakarta flights on Garuda Indonesia and economy domestic flights, taxes included (group ticket, fixed date, no extension)",
+            "Baggage subject to airline rules",
+            "3* hotels, twin/triple",
+            "Tour coach",
+            "Entrance tickets",
+            "Tour programme and meals as per the itinerary",
+            "Tour leader",
+            "Travel kit (luggage tag)",
+            "Travel insurance up to age 82",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Optional tours outside the programme",
+            "Extra cost for a single room",
+            "Australia multiple-entry visa IDR 3,900,000 per person",
+            "Tipping for tour leader and driver IDR 1,350,000 per person"
+        ],
+        "terms": "<ul><li>Price per person: adult twin/triple IDR 45,200,000; child with extra bed (under 12) IDR 44,150,000; child no bed (under 6) IDR 42,100,000; infant (under 23 months) IDR 8,450,000; single supplement IDR 16,600,000</li><li>Minimum departure 20 adults</li><li>Full payment for Australia routes at the latest D-31</li><li>If the Australian visa is rejected, cancellation fees apply as per the terms</li></ul>"
     }
 }

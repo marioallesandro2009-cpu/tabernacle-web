@@ -1,290 +1,353 @@
 [
- {
-  "name": {
-   "en": "Australia",
-   "id": "Australia"
+  {
+    "name": {
+      "en": "Australia",
+      "id": "Australia"
+    },
+    "slug": "australia",
+    "region": "oceania",
+    "sort": 1
   },
-  "slug": "australia",
-  "region": "oceania",
-  "sort": 1
- },
- {
-  "name": {
-   "en": "Austria",
-   "id": "Austria"
+  {
+    "name": {
+      "en": "Austria",
+      "id": "Austria"
+    },
+    "slug": "austria",
+    "region": "europe",
+    "sort": 2
   },
-  "slug": "austria",
-  "region": "europe",
-  "sort": 2
- },
- {
-  "name": {
-   "en": "Belgium",
-   "id": "Belgia"
+  {
+    "name": {
+      "en": "Belgium",
+      "id": "Belgia"
+    },
+    "slug": "belgium",
+    "region": "europe",
+    "sort": 3
   },
-  "slug": "belgium",
-  "region": "europe",
-  "sort": 3
- },
- {
-  "name": {
-   "en": "China",
-   "id": "Tiongkok"
+  {
+    "name": {
+      "en": "China",
+      "id": "Tiongkok"
+    },
+    "slug": "china",
+    "region": "asia",
+    "sort": 4
   },
-  "slug": "china",
-  "region": "asia",
-  "sort": 4
- },
- {
-  "name": {
-   "en": "Czech Republic",
-   "id": "Ceko"
+  {
+    "name": {
+      "en": "Czech Republic",
+      "id": "Ceko"
+    },
+    "slug": "czech-republic",
+    "region": "europe",
+    "sort": 5
   },
-  "slug": "czech-republic",
-  "region": "europe",
-  "sort": 5
- },
- {
-  "name": {
-   "en": "France",
-   "id": "Prancis"
+  {
+    "name": {
+      "en": "France",
+      "id": "Prancis"
+    },
+    "slug": "france",
+    "region": "europe",
+    "sort": 6
   },
-  "slug": "france",
-  "region": "europe",
-  "sort": 6
- },
- {
-  "name": {
-   "en": "Germany",
-   "id": "Jerman"
+  {
+    "name": {
+      "en": "Germany",
+      "id": "Jerman"
+    },
+    "slug": "germany",
+    "region": "europe",
+    "sort": 7
   },
-  "slug": "germany",
-  "region": "europe",
-  "sort": 7
- },
- {
-  "name": {
-   "en": "Hong Kong",
-   "id": "Hong Kong"
+  {
+    "name": {
+      "en": "Hong Kong",
+      "id": "Hong Kong"
+    },
+    "slug": "hong-kong",
+    "region": "asia",
+    "sort": 8
   },
-  "slug": "hong-kong",
-  "region": "asia",
-  "sort": 8
- },
- {
-  "name": {
-   "en": "Hungary",
-   "id": "Hungaria"
+  {
+    "name": {
+      "en": "Hungary",
+      "id": "Hungaria"
+    },
+    "slug": "hungary",
+    "region": "europe",
+    "sort": 9
   },
-  "slug": "hungary",
-  "region": "europe",
-  "sort": 9
- },
- {
-  "name": {
-   "en": "Italy",
-   "id": "Italia"
+  {
+    "name": {
+      "en": "Italy",
+      "id": "Italia"
+    },
+    "slug": "italy",
+    "region": "europe",
+    "sort": 10
   },
-  "slug": "italy",
-  "region": "europe",
-  "sort": 10
- },
- {
-  "name": {
-   "en": "Japan",
-   "id": "Jepang"
+  {
+    "name": {
+      "en": "Japan",
+      "id": "Jepang"
+    },
+    "slug": "japan",
+    "region": "asia",
+    "sort": 11
   },
-  "slug": "japan",
-  "region": "asia",
-  "sort": 11
- },
- {
-  "name": {
-   "en": "Kazakhstan",
-   "id": "Kazakhstan"
+  {
+    "name": {
+      "en": "Kazakhstan",
+      "id": "Kazakhstan"
+    },
+    "slug": "kazakhstan",
+    "region": "central-asia",
+    "sort": 12
   },
-  "slug": "kazakhstan",
-  "region": "central-asia",
-  "sort": 12
- },
- {
-  "name": {
-   "en": "Kyrgyzstan",
-   "id": "Kirgistan"
+  {
+    "name": {
+      "en": "Kyrgyzstan",
+      "id": "Kirgistan"
+    },
+    "slug": "kyrgyzstan",
+    "region": "central-asia",
+    "sort": 13
   },
-  "slug": "kyrgyzstan",
-  "region": "central-asia",
-  "sort": 13
- },
- {
-  "name": {
-   "en": "Luxembourg",
-   "id": "Luksemburg"
+  {
+    "name": {
+      "en": "Luxembourg",
+      "id": "Luksemburg"
+    },
+    "slug": "luxembourg",
+    "region": "europe",
+    "sort": 14
   },
-  "slug": "luxembourg",
-  "region": "europe",
-  "sort": 14
- },
- {
-  "name": {
-   "en": "Macau",
-   "id": "Makau"
+  {
+    "name": {
+      "en": "Macau",
+      "id": "Makau"
+    },
+    "slug": "macau",
+    "region": "asia",
+    "sort": 15
   },
-  "slug": "macau",
-  "region": "asia",
-  "sort": 15
- },
- {
-  "name": {
-   "en": "Malaysia",
-   "id": "Malaysia"
+  {
+    "name": {
+      "en": "Malaysia",
+      "id": "Malaysia"
+    },
+    "slug": "malaysia",
+    "region": "asia",
+    "sort": 16
   },
-  "slug": "malaysia",
-  "region": "asia",
-  "sort": 16
- },
- {
-  "name": {
-   "en": "Netherlands",
-   "id": "Belanda"
+  {
+    "name": {
+      "en": "Netherlands",
+      "id": "Belanda"
+    },
+    "slug": "netherlands",
+    "region": "europe",
+    "sort": 17
   },
-  "slug": "netherlands",
-  "region": "europe",
-  "sort": 17
- },
- {
-  "name": {
-   "en": "New Zealand",
-   "id": "Selandia Baru"
+  {
+    "name": {
+      "en": "New Zealand",
+      "id": "Selandia Baru"
+    },
+    "slug": "new-zealand",
+    "region": "oceania",
+    "sort": 18
   },
-  "slug": "new-zealand",
-  "region": "oceania",
-  "sort": 18
- },
- {
-  "name": {
-   "en": "Philippines",
-   "id": "Filipina"
+  {
+    "name": {
+      "en": "Philippines",
+      "id": "Filipina"
+    },
+    "slug": "philippines",
+    "region": "asia",
+    "sort": 19
   },
-  "slug": "philippines",
-  "region": "asia",
-  "sort": 19
- },
- {
-  "name": {
-   "en": "Singapore",
-   "id": "Singapura"
+  {
+    "name": {
+      "en": "Singapore",
+      "id": "Singapura"
+    },
+    "slug": "singapore",
+    "region": "asia",
+    "sort": 20
   },
-  "slug": "singapore",
-  "region": "asia",
-  "sort": 20
- },
- {
-  "name": {
-   "en": "South Korea",
-   "id": "Korea Selatan"
+  {
+    "name": {
+      "en": "South Korea",
+      "id": "Korea Selatan"
+    },
+    "slug": "south-korea",
+    "region": "asia",
+    "sort": 21
   },
-  "slug": "south-korea",
-  "region": "asia",
-  "sort": 21
- },
- {
-  "name": {
-   "en": "Spain",
-   "id": "Spanyol"
+  {
+    "name": {
+      "en": "Spain",
+      "id": "Spanyol"
+    },
+    "slug": "spain",
+    "region": "europe",
+    "sort": 22
   },
-  "slug": "spain",
-  "region": "europe",
-  "sort": 22
- },
- {
-  "name": {
-   "en": "Switzerland",
-   "id": "Swiss"
+  {
+    "name": {
+      "en": "Switzerland",
+      "id": "Swiss"
+    },
+    "slug": "switzerland",
+    "region": "europe",
+    "sort": 23
   },
-  "slug": "switzerland",
-  "region": "europe",
-  "sort": 23
- },
- {
-  "name": {
-   "en": "Taiwan",
-   "id": "Taiwan"
+  {
+    "name": {
+      "en": "Taiwan",
+      "id": "Taiwan"
+    },
+    "slug": "taiwan",
+    "region": "asia",
+    "sort": 24
   },
-  "slug": "taiwan",
-  "region": "asia",
-  "sort": 24
- },
- {
-  "name": {
-   "en": "Thailand",
-   "id": "Thailand"
+  {
+    "name": {
+      "en": "Thailand",
+      "id": "Thailand"
+    },
+    "slug": "thailand",
+    "region": "asia",
+    "sort": 25
   },
-  "slug": "thailand",
-  "region": "asia",
-  "sort": 25
- },
- {
-  "name": {
-   "en": "Türkiye",
-   "id": "Türkiye"
+  {
+    "name": {
+      "en": "Türkiye",
+      "id": "Türkiye"
+    },
+    "slug": "turkiye",
+    "region": "europe",
+    "sort": 26
   },
-  "slug": "turkiye",
-  "region": "europe",
-  "sort": 26
- },
- {
-  "name": {
-   "en": "UAE",
-   "id": "Uni Emirat Arab"
+  {
+    "name": {
+      "en": "UAE",
+      "id": "Uni Emirat Arab"
+    },
+    "slug": "uae",
+    "region": "middle-east",
+    "sort": 27
   },
-  "slug": "uae",
-  "region": "middle-east",
-  "sort": 27
- },
- {
-  "name": {
-   "en": "USA",
-   "id": "Amerika Serikat"
+  {
+    "name": {
+      "en": "USA",
+      "id": "Amerika Serikat"
+    },
+    "slug": "usa",
+    "region": "america",
+    "sort": 28
   },
-  "slug": "usa",
-  "region": "america",
-  "sort": 28
- },
- {
-  "name": {
-   "en": "Uzbekistan",
-   "id": "Uzbekistan"
+  {
+    "name": {
+      "en": "Uzbekistan",
+      "id": "Uzbekistan"
+    },
+    "slug": "uzbekistan",
+    "region": "central-asia",
+    "sort": 29
   },
-  "slug": "uzbekistan",
-  "region": "central-asia",
-  "sort": 29
- },
- {
-  "name": {
-   "en": "Vietnam",
-   "id": "Vietnam"
+  {
+    "name": {
+      "en": "Vietnam",
+      "id": "Vietnam"
+    },
+    "slug": "vietnam",
+    "region": "asia",
+    "sort": 30
   },
-  "slug": "vietnam",
-  "region": "asia",
-  "sort": 30
- },
- {
-  "name": {
-   "en": "Saudi Arabia",
-   "id": "Arab Saudi"
+  {
+    "name": {
+      "en": "Saudi Arabia",
+      "id": "Arab Saudi"
+    },
+    "slug": "saudi-arabia",
+    "region": "middle-east",
+    "sort": 31
   },
-  "slug": "saudi-arabia",
-  "region": "middle-east",
-  "sort": 31
- },
- {
-  "name": {
-   "en": "Russia",
-   "id": "Rusia"
+  {
+    "name": {
+      "en": "Russia",
+      "id": "Rusia"
+    },
+    "slug": "russia",
+    "region": "asia",
+    "sort": 41
   },
-  "slug": "russia",
-  "region": "asia",
-  "sort": 41
- }
+  {
+    "name": {
+      "en": "Indonesia",
+      "id": "Indonesia"
+    },
+    "slug": "indonesia",
+    "region": "asia",
+    "sort": 42
+  },
+  {
+    "name": {
+      "en": "Israel",
+      "id": "Israel"
+    },
+    "slug": "israel",
+    "region": "middle-east",
+    "sort": 43
+  },
+  {
+    "name": {
+      "en": "Jordan",
+      "id": "Yordania"
+    },
+    "slug": "jordan",
+    "region": "middle-east",
+    "sort": 44
+  },
+  {
+    "name": {
+      "en": "Egypt",
+      "id": "Mesir"
+    },
+    "slug": "egypt",
+    "region": "middle-east",
+    "sort": 45
+  },
+  {
+    "name": {
+      "en": "United Kingdom",
+      "id": "Inggris"
+    },
+    "slug": "united-kingdom",
+    "region": "europe",
+    "sort": 46
+  },
+  {
+    "name": {
+      "en": "Ireland",
+      "id": "Irlandia"
+    },
+    "slug": "ireland",
+    "region": "europe",
+    "sort": 47
+  },
+  {
+    "name": {
+      "en": "Iceland",
+      "id": "Islandia"
+    },
+    "slug": "iceland",
+    "region": "europe",
+    "sort": 48
+  }
 ]
