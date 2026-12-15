@@ -5130,7 +5130,7 @@
         "min_pax": null,
         "no": 48,
         "type": "fit",
-        "name": "1 Day Trip Ciwidey",
+        "name": "Day Trip Ciwidey",
         "slug": "1-day-trip-ciwidey",
         "duration": "1D",
         "area_label": {
@@ -5332,7 +5332,7 @@
         "min_pax": 6,
         "no": 49,
         "type": "fit",
-        "name": "1 Day Trip Bogor Escape",
+        "name": "Day Trip Bogor Escape",
         "slug": "1-day-trip-bogor-escape",
         "duration": "1D",
         "area_label": {
@@ -5477,7 +5477,7 @@
         "min_pax": null,
         "no": 50,
         "type": "fit",
-        "name": "2D1N Pulau Pari",
+        "name": "Pulau Pari",
         "slug": "2d1n-pulau-pari",
         "duration": "2D1N",
         "area_label": {
@@ -5645,7 +5645,7 @@
         "min_pax": 2,
         "no": 51,
         "type": "fit",
-        "name": "2D1N Bandung – Lembang Tour",
+        "name": "Bandung – Lembang Tour",
         "slug": "2d1n-bandung-lembang-tour",
         "duration": "2D1N",
         "area_label": {
@@ -5721,7 +5721,7 @@
         "min_pax": 2,
         "no": 52,
         "type": "fit",
-        "name": "2D1N Lembang – Ciwidey Tour",
+        "name": "Lembang – Ciwidey Tour",
         "slug": "2d1n-lembang-ciwidey-tour",
         "duration": "2D1N",
         "area_label": {
@@ -5797,7 +5797,7 @@
         "min_pax": 2,
         "no": 53,
         "type": "fit",
-        "name": "4D3N MotoGP Thailand",
+        "name": "MotoGP Thailand",
         "slug": "4d3n-motogp-thailand",
         "duration": "4D3N",
         "area_label": {
@@ -5902,7 +5902,7 @@
         "min_pax": 2,
         "no": 54,
         "type": "fit",
-        "name": "5D4N Bangkok Pattaya Kanchanaburi",
+        "name": "Bangkok Pattaya Kanchanaburi",
         "slug": "5d4n-bangkok-pattaya-kanchanaburi",
         "duration": "5D4N",
         "area_label": {
@@ -5999,7 +5999,7 @@
         "min_pax": 2,
         "no": 55,
         "type": "fit",
-        "name": "8D7N Highlight Taiwan Round Island Tour",
+        "name": "Highlight Taiwan Round Island Tour",
         "slug": "8d7n-highlight-taiwan-round-island-tour",
         "duration": "8D7N",
         "area_label": {
@@ -6120,7 +6120,7 @@
         "min_pax": 2,
         "no": 56,
         "type": "fit",
-        "name": "7D6N Adventure Taiwan Alishan Trip",
+        "name": "Adventure Taiwan Alishan Trip",
         "slug": "7d6n-adventure-taiwan-alishan-trip",
         "duration": "7D6N",
         "area_label": {
@@ -6234,7 +6234,7 @@
         "min_pax": 15,
         "no": 57,
         "type": "group",
-        "name": "5D3N Super Sale Korea Nami Halal",
+        "name": "Super Sale Korea Nami Halal",
         "slug": "5d3n-super-sale-korea-nami-halal",
         "duration": "5D3N",
         "area_label": {
@@ -6431,7 +6431,7 @@
         "min_pax": 25,
         "no": 58,
         "type": "group",
-        "name": "9D7N Spring Korea Seoul Busan Jeonju",
+        "name": "Spring Korea Seoul Busan Jeonju",
         "slug": "9d7n-spring-korea-seoul-busan-jeonju",
         "duration": "9D7N",
         "area_label": {
@@ -6573,7 +6573,7 @@
         "min_pax": 25,
         "no": 59,
         "type": "group",
-        "name": "11D8N Specta Yunnan Balagezong Shangrila + Yulong Snow Mountain & Royal Banquet",
+        "name": "Specta Yunnan Balagezong Shangrila + Yulong Snow Mountain & Royal Banquet",
         "slug": "11d8n-specta-yunnan-balagezong-shangrila",
         "duration": "11D8N",
         "area_label": {
@@ -6732,7 +6732,7 @@
         "min_pax": 24,
         "no": 60,
         "type": "group",
-        "name": "11D9N Fantastic Jiuzhaigou Bipenggou + Fenghuang Zhangjiajie",
+        "name": "Fantastic Jiuzhaigou Bipenggou + Fenghuang Zhangjiajie",
         "slug": "11d9n-fantastic-jiuzhaigou-bipenggou-fenghuang-zhangjiajie",
         "duration": "11D9N",
         "area_label": {
@@ -6944,7 +6944,7 @@
         "min_pax": 30,
         "no": 61,
         "type": "worship",
-        "name": "12D9N Holyland Jerusalem Mesir Petra",
+        "name": "Holyland Jerusalem Mesir Petra",
         "slug": "12d9n-holyland-jerusalem-mesir-petra",
         "duration": "12D9N",
         "area_label": {
@@ -7124,7 +7124,7 @@
         "min_pax": 25,
         "no": 62,
         "type": "worship",
-        "name": "8D5N Holyland Jerusalem",
+        "name": "Holyland Jerusalem",
         "slug": "8d5n-holyland-jerusalem",
         "duration": "8D5N",
         "area_label": {
@@ -7454,7 +7454,7 @@
         "min_pax": 30,
         "no": 63,
         "type": "group",
-        "name": "10D7N UK + Scotland + Ireland Winter Season",
+        "name": "UK + Scotland + Ireland Winter Season",
         "slug": "10d7n-uk-scotland-ireland-winter-season",
         "duration": "10D7N",
         "area_label": {
@@ -7633,7 +7633,7 @@
         "min_pax": 30,
         "no": 64,
         "type": "group",
-        "name": "11D8N Explore Iceland + Hunting Aurora & Paris Tour",
+        "name": "Explore Iceland + Hunting Aurora & Paris Tour",
         "slug": "11d8n-explore-iceland-hunting-aurora-paris-tour",
         "duration": "11D8N",
         "area_label": {
@@ -7791,7 +7791,7 @@
         "min_pax": 20,
         "no": 65,
         "type": "group",
-        "name": "7D4N Eid Hot Deal Australia Sydney Melbourne",
+        "name": "Eid Hot Deal Australia Sydney Melbourne",
         "slug": "7d4n-eid-hot-deal-australia-sydney-melbourne",
         "duration": "7D4N",
         "area_label": {
@@ -7945,7 +7945,7 @@
         "min_pax": 20,
         "no": 66,
         "type": "group",
-        "name": "9D7N Lebaran Holiday Complete Australia with Movie World",
+        "name": "Lebaran Holiday Complete Australia with Movie World",
         "slug": "9d7n-lebaran-holiday-complete-australia-movie-world",
         "duration": "9D7N",
         "area_label": {

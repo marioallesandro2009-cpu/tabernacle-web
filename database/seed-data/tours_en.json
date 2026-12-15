@@ -2735,7 +2735,7 @@
         "terms": "<ul><li>Minimum departure 20 adult participants</li><li>The Child column in the schedule = child without a bed (IDR 69,050,000)</li><li>Passport valid at least 7 months after the return date</li><li>Series group tour programme (consortium) of several travel agents, bookings are first come first served</li><li>Deposit IDR 10,000,000 per person with a passport copy</li><li>Participants over 69 or with physical or mental limitations must be accompanied and pay an extra insurance premium</li><li>Airport tax, fuel surcharge, tipping, visa, schedules and prices may change at any time</li></ul>"
     },
     "1-day-trip-ciwidey": {
-        "name": "1 Day Trip Ciwidey",
+        "name": "Day Trip Ciwidey",
         "dates_label": "December 2026 – January 2027: 20, 22, 24, 25, 26, 29, 31 Dec; 2, 5, 9, 16, 24, 31 Jan",
         "itinerary": [
             {
@@ -2766,7 +2766,7 @@
         "terms": "<ul><li>Pick-up points: Bogor (Citereup toll exit), Depok (Cisalak toll exit), Tangerang (Al-A'zhom Mosque, Transmart Cikokol, Kebon Nanas, WTC Serpong), Jakarta (Kebon Jeruk 2 toll exit, Plaza Semanggi, Hotel Ibis Slipi, UKI Cawang stop), Bekasi (Hotel Amarossa stop), West Cikarang, Karawang (Badami toll exit), Purwakarta (Sadang toll exit)</li><li>Deposit IDR 150,000 per person, non-refundable</li><li>Full payment at the latest 1 day before departure</li><li>Seats are limited on each date; the rundown may change with conditions on the day</li></ul>"
     },
     "1-day-trip-bogor-escape": {
-        "name": "1 Day Trip Bogor Escape",
+        "name": "Day Trip Bogor Escape",
         "dates_label": "January – February 2027: 10, 17, 24, 31 Jan; 7, 14, 21, 28 Feb",
         "itinerary": [
             {
@@ -2791,7 +2791,7 @@
         "terms": "<ul><li>Meeting point: Ice Juice Kedungsari, Jl. Perjuangan, Kebon Jeruk</li><li>Minimum departure 6 participants</li><li>Deposit IDR 150,000 per person, non-refundable</li><li>Full payment at the latest 1 day before departure</li><li>Seats are limited; the rundown may change with conditions on the day</li></ul>"
     },
     "2d1n-pulau-pari": {
-        "name": "2D1N Pulau Pari",
+        "name": "Pulau Pari",
         "dates_label": "December 2026 – January 2027 (Saturday–Sunday, price by departure point)",
         "itinerary": [
             {
@@ -2828,7 +2828,7 @@
         "terms": "<ul><li>Price by departure point: Muara Angke port IDR 535,000, Baywalk Mall pier IDR 880,000, Sunda Kelapa pier IDR 905,000</li><li>Deposit IDR 150,000 per person, non-refundable</li><li>Full payment at the latest 1 day before departure</li><li>Seats are limited; the rundown may change with conditions on the day</li></ul>"
     },
     "2d1n-bandung-lembang-tour": {
-        "name": "2D1N Bandung – Lembang Tour",
+        "name": "Bandung – Lembang Tour",
         "dates_label": "October 2026 – February 2027 (low season)",
         "itinerary": [
             {
@@ -2861,7 +2861,7 @@
         "terms": "<ul><li>Price per person by group size: 2 pax IDR 2,345,000 (Avanza); 3 pax IDR 2,050,000; 4 pax IDR 1,900,000; 5 pax IDR 1,940,000 (Innova); 6 pax IDR 1,850,000; 7 pax IDR 1,800,000 (Hyundai H-1); 8 pax IDR 1,950,000 (Hiace); 9 pax IDR 1,895,000</li><li>Pick-up and drop-off in Jakarta/Kertajati, extra per person: 2 pax IDR 630,000; 3 pax IDR 500,000; 4 pax IDR 430,000; 5 pax IDR 375,000; 6–7 pax IDR 350,000/325,000; 8 pax IDR 325,000; 9 pax IDR 315,000</li><li>Minimum 2 participants; hotel rates are dynamic</li><li>Cancellation by the booker after payment: the deposit is not refundable</li><li>Insurance is not included; weather and natural disasters are beyond our responsibility</li></ul>"
     },
     "2d1n-lembang-ciwidey-tour": {
-        "name": "2D1N Lembang – Ciwidey Tour",
+        "name": "Lembang – Ciwidey Tour",
         "dates_label": "October 2026 – February 2027 (low season)",
         "itinerary": [
             {
@@ -2894,7 +2894,7 @@
         "terms": "<ul><li>Price per person by group size: 2 pax IDR 2,500,000 (Avanza); 3 pax IDR 2,215,000; 4 pax IDR 2,075,000; 5 pax IDR 2,110,000 (Innova); 6 pax IDR 2,035,000; 7 pax IDR 1,980,000 (Hyundai H-1); 8 pax IDR 2,125,000 (Hiace); 9 pax IDR 2,070,000</li><li>Pick-up and drop-off in Jakarta/Kertajati available for an extra fee per person by group size</li><li>Minimum 2 participants; hotel rates are dynamic</li><li>Cancellation by the booker after payment: the deposit is not refundable</li><li>Insurance is not included; weather and natural disasters are beyond our responsibility</li></ul>"
     },
     "4d3n-motogp-thailand": {
-        "name": "4D3N MotoGP Thailand",
+        "name": "MotoGP Thailand",
         "dates_label": "5 – 8 March 2027",
         "itinerary": [
             {
@@ -2940,7 +2940,7 @@
         "terms": "<ul><li>Price per person, 3* hotels (Almaz Bangkok, Aisana Korat): 2–3 pax IDR 16,900,000; 4–6 pax IDR 12,600,000; 7–10 pax IDR 11,600,000; 11–14 pax IDR 12,100,000; single supplement IDR 2,850,000</li><li>Price per person, 4* hotels (Almeroz Bangkok, Kantary Korat): 2–3 pax IDR 17,700,000; 4–6 pax IDR 13,600,000; 7–10 pax IDR 12,450,000; 11–14 pax IDR 13,050,000; single supplement IDR 3,600,000</li><li>Minimum 2 participants</li><li>Deposit IDR 8,000,000 per person with the flight ticket and a passport photo (valid at least 6 months); non-refundable</li><li>Full payment at the latest 30 days before departure</li><li>Cancellation: 50% (30–20 days before) plus penalty; 100% (19 days before)</li><li>Hotel rates are dynamic and may change with occupancy and group size</li></ul>"
     },
     "5d4n-bangkok-pattaya-kanchanaburi": {
-        "name": "5D4N Bangkok Pattaya Kanchanaburi",
+        "name": "Bangkok Pattaya Kanchanaburi",
         "dates_label": "1 November 2026 – 31 March 2027",
         "itinerary": [
             {
@@ -2989,7 +2989,7 @@
         "terms": "<ul><li>Price per person (twin / single / child 2–11 without extra bed): standard hotels IDR 4,400,000 / 5,500,000 / 4,500,000; 4,600,000 / 5,900,000 / 4,500,000; 4,900,000 / 6,400,000 / 4,500,000; 5,200,000 / 6,800,000 / 4,500,000; 5,400,000 / 7,550,000 / 4,900,000; 5,950,000 / 8,450,000 / 4,900,000; 7,050,000 / 10,900,000 / 4,900,000 (higher hotel category each step)</li><li>Valid 1 November 2026 – 31 March 2027. Blackout: 10–13 Dec 2026; 22 Dec 2026 – 5 Jan 2027; Chinese New Year 3–9 Feb 2027</li><li>Infants under 2 travel free</li><li>Deposit IDR 5,000,000 per person, non-refundable; full payment 30 days before departure</li><li>Cancellation: 30% (60–46 days), 50% (45–30 days), 100% (under 30 days)</li></ul>"
     },
     "8d7n-highlight-taiwan-round-island-tour": {
-        "name": "8D7N Highlight Taiwan Round Island Tour",
+        "name": "Highlight Taiwan Round Island Tour",
         "dates_label": "August 2026 – March 2027, every Thursday",
         "itinerary": [
             {
@@ -3052,7 +3052,7 @@
         "terms": "<ul><li>Price per person: twin/triple IDR 15,100,000; single IDR 21,750,000; child 2–11 (1 adult + 1 child) IDR 15,100,000; extra bed IDR 13,050,000; no bed IDR 9,500,000</li><li>Surcharge per person: 24 Sep, 8 Oct, 22 Oct IDR 400,000; 24 Dec and 31 Dec IDR 2,100,000; 25 Feb 2027 IDR 400,000. Blackout 4 Feb 2027</li><li>The guide is available during city tours only; not valid for China and Taiwan passport holders</li><li>Deposit IDR 5,000,000 per person with the flight ticket; non-refundable</li></ul>"
     },
     "7d6n-adventure-taiwan-alishan-trip": {
-        "name": "7D6N Adventure Taiwan Alishan Trip",
+        "name": "Adventure Taiwan Alishan Trip",
         "dates_label": "August 2026 – March 2027, every Sunday",
         "itinerary": [
             {
@@ -3110,7 +3110,7 @@
         "terms": "<ul><li>Price per person: twin/triple IDR 14,400,000; single IDR 19,500,000; child 2–11 (1 adult + 1 child) IDR 14,400,000; extra bed IDR 12,350,000; no bed IDR 9,300,000</li><li>Surcharge per person: 20 Sep, 27 Sep, 4 Oct, 25 Oct IDR 500,000; 20 Dec IDR 2,100,000; 27 Dec IDR 3,800,000; 28 Feb 2027 IDR 350,000. Blackout 7 Feb 2027</li><li>The guide is available during city tours only; not valid for China and Taiwan passport holders</li><li>Deposit IDR 5,000,000 per person with the flight ticket; non-refundable</li></ul>"
     },
     "5d3n-super-sale-korea-nami-halal": {
-        "name": "5D3N Super Sale Korea Nami Halal",
+        "name": "Super Sale Korea Nami Halal",
         "dates_label": "January 2027: 6, 13, 20, 27; February 2027: 6, 13, 17, 27; March 2027: 20",
         "itinerary": [
             {
@@ -3163,7 +3163,7 @@
         "terms": "<ul><li>Price per person: January (6, 13, 20, 27) adult twin share IDR 13,150,000, no bed IDR 12,600,000; February and March (6, 13, 17, 27 Feb; 20 Mar) IDR 12,400,000, no bed IDR 11,900,000; single supplement IDR 4,150,000</li><li>Minimum departure 15 adult participants</li><li>Deposit IDR 6,000,000 per person plus visa fee; non-refundable</li><li>Full payment at the latest 30 days before departure</li><li>Cancellation: 50% (35–16 days before), 100% (15–1 days before)</li><li>Airport tax and fuel surcharge may change at any time</li></ul>"
     },
     "9d7n-spring-korea-seoul-busan-jeonju": {
-        "name": "9D7N Spring Korea Seoul Busan Jeonju",
+        "name": "Spring Korea Seoul Busan Jeonju",
         "dates_label": "7 March 2027",
         "itinerary": [
             {
@@ -3236,7 +3236,7 @@
         "terms": "<ul><li>Price per person: adult/child with extra bed IDR 21,400,000; child no bed IDR 21,100,000; single supplement IDR 7,950,000</li><li>Minimum departure 25 adult participants</li><li>Deposit IDR 7,000,000 per person; full payment at the latest 30 days before departure</li><li>Participants not eligible for the group visa apply for an individual visa at IDR 1,500,000 per person</li></ul>"
     },
     "11d8n-specta-yunnan-balagezong-shangrila": {
-        "name": "11D8N Specta Yunnan Balagezong Shangrila + Yulong Snow Mountain & Royal Banquet",
+        "name": "Specta Yunnan Balagezong Shangrila + Yulong Snow Mountain & Royal Banquet",
         "dates_label": "7 March 2027",
         "itinerary": [
             {
@@ -3320,7 +3320,7 @@
         "terms": "<ul><li>Price per person: adult/child with extra bed IDR 28,800,000; child no bed and infant (max 2 years) IDR 28,300,000; single supplement IDR 5,900,000</li><li>Minimum departure 25 adults; this product cannot be extended</li><li>Down payment IDR 8,000,000 per person (high season), non-refundable; full payment 30 days before departure</li><li>Insurance for ages 70–74 costs IDR 80,000 extra; ages 75–82 IDR 160,000 extra</li></ul>"
     },
     "11d9n-fantastic-jiuzhaigou-bipenggou-fenghuang-zhangjiajie": {
-        "name": "11D9N Fantastic Jiuzhaigou Bipenggou + Fenghuang Zhangjiajie",
+        "name": "Fantastic Jiuzhaigou Bipenggou + Fenghuang Zhangjiajie",
         "dates_label": "January: 21; April: 6, 20; May: 18; June: 1, 8 (2027)",
         "itinerary": [
             {
@@ -3405,7 +3405,7 @@
         "terms": "<ul><li>Price per person: Jan, Apr, Jun adult/child extra bed IDR 15,950,000, child no bed IDR 15,650,000; May IDR 17,000,000, no bed IDR 16,250,000; single supplement IDR 4,850,000</li><li>Minimum departure 24 adults; this product cannot be extended</li><li>Down payment IDR 5,000,000 per person (high season), non-refundable; full payment 30 days before departure</li></ul>"
     },
     "12d9n-holyland-jerusalem-mesir-petra": {
-        "name": "12D9N Holyland Jerusalem Egypt Petra",
+        "name": "Holyland Jerusalem Egypt Petra",
         "dates_label": "10 January and 10 February 2027",
         "itinerary": [
             {
@@ -3490,7 +3490,7 @@
         "terms": "<ul><li>Price per person twin/triple IDR 56,350,000; minimum departure 30 adults</li><li>Registration with a deposit of IDR 10,000,000 (non-refundable) at the latest 45 days before departure; full payment at the latest 45 days before departure</li><li>Passport valid at least 6 months after the return date</li><li>Cancellation: 50% (D-30), 60% (D-20), 70% (D-10), 100% (D-7)</li><li>A participant who falls ill may postpone departure by up to 6 months (administration fee USD 150 per person)</li></ul>"
     },
     "8d5n-holyland-jerusalem": {
-        "name": "8D5N Holyland Jerusalem",
+        "name": "Holyland Jerusalem",
         "dates_label": "January – December 2027",
         "itinerary": [
             {
@@ -3555,7 +3555,7 @@
         "terms": "<ul><li>Price per person twin/triple IDR 40,800,000; minimum departure 25 adults</li><li>Registration with a deposit of IDR 10,000,000 (non-refundable); full payment at the latest 45 days before departure</li><li>Passport valid at least 6 months after the return date</li><li>Departures 2027: 2 Jan, 11 Feb, 10 Mar, 25 Mar*, 15 Apr, 29 Apr, 1 May, 14 May, 19/20* Jun, 2* Jul, 29 Jul, 12 Aug, 2 Sep, 23 Sep, 5 Oct, 23 Oct, 10 Nov, 2/3 Dec</li></ul>"
     },
     "10d7n-uk-scotland-ireland-winter-season": {
-        "name": "10D7N UK + Scotland + Ireland Winter Season",
+        "name": "UK + Scotland + Ireland Winter Season",
         "dates_label": "January: 20, 27; February: 1, 12 (2027)",
         "itinerary": [
             {
@@ -3630,7 +3630,7 @@
         "terms": "<ul><li>Price per person: adult twin IDR 36,600,000; child no bed IDR 36,200,000; single supplement IDR 10,350,000</li><li>Minimum departure 30 adults; fixed group booking dates</li><li>Deposit DP 1 of IDR 3,000,000 (registration) following the programme scheme; no refund of the deposit if the participant cancels</li><li>If regular visa slots are full a prime-time fee of +IDR 1,000,000 per person applies; if prime time is full, apply-anywhere +IDR 3,000,000 per person</li><li>Passport valid at least 6 months after the return date</li></ul>"
     },
     "11d8n-explore-iceland-hunting-aurora-paris-tour": {
-        "name": "11D8N Explore Iceland + Hunting Aurora & Paris Tour",
+        "name": "Explore Iceland + Hunting Aurora & Paris Tour",
         "dates_label": "1 February 2027",
         "itinerary": [
             {
@@ -3713,7 +3713,7 @@
         "terms": "<ul><li>Price per person: adult twin IDR 47,150,000; child no bed IDR 46,700,000; single supplement IDR 11,500,000</li><li>Minimum departure 30 adults; fixed group booking dates</li><li>Deposit DP 1 of IDR 3,000,000 (registration); no refund of the deposit if the participant cancels</li><li>Passport valid at least 6 months after the return date</li></ul>"
     },
     "7d4n-eid-hot-deal-australia-sydney-melbourne": {
-        "name": "7D4N Eid Hot Deal Australia Sydney Melbourne",
+        "name": "Eid Hot Deal Australia Sydney Melbourne",
         "dates_label": "5, 7, 8, 9 March 2027",
         "itinerary": [
             {
@@ -3774,7 +3774,7 @@
         "terms": "<ul><li>Price per person: adult twin/triple and child with extra bed IDR 35,000,000; child no bed IDR 33,950,000; infant (under 23 months) IDR 7,200,000; single supplement IDR 9,500,000</li><li>Minimum departure 20 adults</li><li>Full payment for Australia routes at the latest D-31</li><li>If the Australian visa is rejected, cancellation fees apply as per the terms</li></ul>"
     },
     "9d7n-lebaran-holiday-complete-australia-movie-world": {
-        "name": "9D7N Lebaran Holiday Complete Australia with Movie World",
+        "name": "Lebaran Holiday Complete Australia with Movie World",
         "dates_label": "4 March 2027",
         "itinerary": [
             {
