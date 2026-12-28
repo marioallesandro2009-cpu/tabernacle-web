@@ -8069,5 +8069,478 @@
             "australia"
         ],
         "available_until": "2027-03-04"
+    },
+    {
+        "region": "asia",
+        "route": "Mandalika – Tanjung Luar – Pink Beach – Mataram – Senggigi",
+        "has_shopping": true,
+        "is_featured": false,
+        "featured_sort": 0,
+        "sort": 0,
+        "flights_included": false,
+        "dp_min": null,
+        "min_pax": 4,
+        "no": 67,
+        "type": "fit",
+        "name": "Lombok Pink Beach",
+        "slug": "3d2n-lombok-pink-beach",
+        "duration": "3D2N",
+        "area_label": {
+            "en": "Lombok, Indonesia",
+            "id": "Lombok, Indonesia"
+        },
+        "description": {
+            "en": "<p>Three days across Lombok by private car: Sade traditional village, the Mandalika circuit, a private boat to Pink Beach with snorkelling, and Senggigi.</p>",
+            "id": "<p>Tiga hari menjelajah Lombok dengan mobil pribadi: Kampung Adat Sade, Sirkuit Mandalika, private boat ke Pink Beach dengan snorkeling, dan Senggigi.</p>"
+        },
+        "highlights": [
+            "Kampung Adat Sade",
+            "Sirkuit Internasional Mandalika",
+            "Pantai Tangsi (Pink Beach)",
+            "Bukit Merese",
+            "Islamic Center Mataram",
+            "Pantai Senggigi"
+        ],
+        "cover": "tours/3d2n-lombok-pink-beach.webp",
+        "cover_alt": "Kolase foto Lombok: Kampung Adat Sade, Sirkuit Mandalika dan pantai",
+        "cover_credit": "Foto: brosur paket supplier",
+        "pdf": "pdf/3d2n-lombok-pink-beach.pdf",
+        "itinerary": [
+            {
+                "n": 1,
+                "title": "AIRPORT LOMBOK – JELAJAH MANDALIKA",
+                "meals": "MS, MM",
+                "hotel": "",
+                "text": "Tiba di Bandara Internasional Lombok, disambut tim kami. Makan siang di restoran lokal, lalu ke Desa Sukarara (sentra kain tenun songket; ada kesempatan mencoba pakaian adat untuk berfoto) dan Kampung Adat Sade untuk mengenal budaya Suku Sasak. Lanjut ke Mandalika Beach Park dengan latar Sirkuit Internasional Mandalika, Pantai Mawun dan Pantai Selong Belanak. Makan malam di restoran, lalu check-in hotel."
+            },
+            {
+                "n": 2,
+                "title": "JELAJAH PINK BEACH",
+                "meals": "MP, MS, MM",
+                "hotel": "",
+                "text": "Setelah sarapan menuju Pelabuhan Tanjung Luar, lalu naik private boat ke Pulau Pasir, Pantai Tangsi (Pink Beach) dan snorkeling di Gili Petelu. Makan siang seafood BBQ dari crew boat, lalu ke Bukit Tangsi untuk melihat Pink Beach dari ketinggian. Kembali ke Tanjung Luar, lanjut ke Bukit Merese untuk matahari terbenam, makan malam, dan kembali ke hotel."
+            },
+            {
+                "n": 3,
+                "title": "LOMBOK EXOTIC – TRANSFER AIRPORT",
+                "meals": "MP, MS",
+                "hotel": "",
+                "text": "Setelah sarapan dan check-out: Kota Tua Ampenan, Islamic Center Mataram, dan Pantai Senggigi. Makan siang Ayam Taliwang, belanja oleh-oleh khas Lombok, lalu Desa Banyumulek (sentra gerabah). Diantar ke Bandara Internasional Lombok untuk penerbangan pulang."
+            }
+        ],
+        "dates_label": "Desember 2026 – 20 Desember 2027",
+        "price_from": 3000000,
+        "includes": [
+            "Akomodasi hotel 2 malam, kamar twin share",
+            "Sarapan pagi buffet di hotel",
+            "Transportasi private selama program tour",
+            "3 kali makan siang dan 2 kali makan malam di restoran sesuai itinerary",
+            "Private outrigger boat menuju Pink Beach",
+            "Driver merangkap tour guide",
+            "Air mineral, soft drink dingin dan tisu basah di cool box selama perjalanan",
+            "Biaya parkir dan tiket masuk objek wisata sesuai itinerary",
+            "PPh 2%"
+        ],
+        "excludes": [
+            "Tiket pesawat",
+            "Pengeluaran pribadi seperti mini bar, telepon, layanan kamar, laundry, tambahan makan di luar acara perjalanan, dan pengeluaran pribadi lainnya",
+            "Anak dan bayi yang menempati kursi sendiri tetap membayar biaya layanan",
+            "Optional tour di luar program paket",
+            "Tipping driver dan tour guide (sukarela)"
+        ],
+        "terms": "<ul><li>Harga per orang dalam Rupiah, hotel pilihan dengan kamar twin share, untuk 4–5 / 6–7 / 8–9 / 10 peserta: Panfilla Kuta ★3 Rp3.300.000 / 3.150.000 / 3.100.000 / 3.000.000; JM Kuta ★3 Rp3.350.000 / 3.200.000 / 3.150.000 / 3.050.000; Montana Ocean ★4 Rp3.600.000 / 3.450.000 / 3.400.000 / 3.300.000; Sima Mandalika ★4 dan Raja Kuta ★4 Rp3.700.000 / 3.550.000 / 3.500.000 / 3.400.000</li><li>Single supplement: Rp650.000 (Panfilla), Rp750.000 (JM Kuta), Rp900.000 (Montana Ocean), Rp1.050.000 (Sima Mandalika dan Raja Kuta)</li><li>Berlaku untuk Domestic Market dan pemegang KITAS, periode Low Season; harga High Season (Natal, Tahun Baru, Lebaran, MotoGP, event khusus) disesuaikan</li><li>Minimum keberangkatan 4 orang; harga khusus tersedia untuk pemesanan grup</li><li>Konfirmasi dengan DP 50%, pelunasan paling lambat H-7; pembayaran yang diterima tidak dapat dikembalikan</li><li>Seluruh transportasi private, tidak digabung dengan peserta lain</li><li>Program dapat berubah menyesuaikan cuaca, jalan, dan kondisi di lapangan; aktivitas air dan outdoor mengikuti faktor keselamatan</li><li>Harga akomodasi hotel dan villa lain tersedia on request</li></ul>",
+        "countries": [
+            "indonesia"
+        ],
+        "available_until": "2027-12-20"
+    },
+    {
+        "region": "europe",
+        "route": "Madrid – Zaragoza – Barcelona – Valencia – Granada – Seville – Lisbon – Toledo",
+        "has_shopping": false,
+        "is_featured": false,
+        "featured_sort": 0,
+        "sort": 0,
+        "flights_included": false,
+        "dp_min": 10000000,
+        "min_pax": 2,
+        "no": 68,
+        "type": "fit",
+        "name": "Sunny Europe",
+        "slug": "8d7n-sunny-europe",
+        "duration": "8D7N",
+        "area_label": {
+            "en": "Spain & Portugal",
+            "id": "Spanyol & Portugal"
+        },
+        "description": {
+            "en": "<p>Eight days by coach across Spain and Portugal: Madrid, Barcelona, Valencia, Granada, Seville and Lisbon, with a weekly departure every Sunday in 2027.</p>",
+            "id": "<p>Delapan hari dengan bus menyusuri Spanyol dan Portugal: Madrid, Barcelona, Valencia, Granada, Seville, dan Lisbon, dengan keberangkatan setiap hari Minggu sepanjang 2027.</p>"
+        },
+        "highlights": [
+            "Plaza Mayor",
+            "Basilica of Our Lady of the Pillar",
+            "Sagrada Familia",
+            "Camp Nou Stadium",
+            "Valencia Cathedral",
+            "Ciudad de las Artes y las Ciencias",
+            "Alhambra Palace",
+            "Seville Cathedral",
+            "Maria Luisa Park",
+            "Cabo da Roca",
+            "Toledo Cathedral"
+        ],
+        "cover": "tours/8d7n-sunny-europe.webp",
+        "cover_alt": "Kolase foto Spanyol: Plaza Mayor Madrid, Royal Palace dan Basilica del Pilar",
+        "cover_credit": "Foto: brosur paket supplier",
+        "pdf": "pdf/8d7n-sunny-europe.pdf",
+        "itinerary": [
+            {
+                "n": 1,
+                "title": "MADRID",
+                "meals": "",
+                "hotel": "",
+                "text": "Tiba di Bandara Madrid, dijemput dan diantar ke hotel untuk check-in dan beristirahat."
+            },
+            {
+                "n": 2,
+                "title": "MADRID – ZARAGOZA",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Menuju pusat kota Madrid melewati Cibeles Fountain, mengunjungi Plaza Mayor, Plaza de España, Royal Palace of Madrid dan Puerta del Sol. Lanjut ke Zaragoza untuk Basilica of Our Lady of the Pillar. Tiket Royal Palace disarankan dibeli online lebih dulu."
+            },
+            {
+                "n": 3,
+                "title": "ZARAGOZA – BARCELONA",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Menuju Barcelona: Columbus Monument, La Rambla, dan Sagrada Família. Singgah di Camp Nou Stadium untuk berfoto (hanya dari luar karena renovasi), lalu Olympic Stadium di Montjuïc Hill. Waktu bebas di Plaça de Catalunya. Tiket Sagrada Família disarankan dibeli online pada musim ramai."
+            },
+            {
+                "n": 4,
+                "title": "BARCELONA – VALENCIA – ALICANTE",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Menuju Valencia: City Hall Square, Ancient City Gates dan Valencia Cathedral, serta photo stop di Ciudad de las Artes y las Ciencias. Lanjut ke Alicante."
+            },
+            {
+                "n": 5,
+                "title": "ALICANTE – MIJAS – GRANADA – MALAGA",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Menuju Granada. Pilih mengunjungi Alhambra Palace atau waktu bebas di kota tua Granada, lalu kunjungan grup wajib ke Mijas (biaya ditanggung peserta), desa putih khas Andalusia. Tiket Alhambra disarankan dibeli online karena kuota terbatas."
+            },
+            {
+                "n": 6,
+                "title": "MALAGA – RONDA – SEVILLE",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Kunjungan grup wajib ke Ronda (biaya ditanggung peserta) dengan rumah putih di tepi tebing dan jembatan Puente Nuevo. Lanjut ke Seville: Seville Cathedral, Alcázar of Seville, kawasan Santa Cruz, Torre del Oro, Maria Luisa Park dan Plaza de España."
+            },
+            {
+                "n": 7,
+                "title": "SEVILLE – LISBON",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Menuju Lisbon: Cabo da Roca dengan panorama Samudra Atlantik, Belém Tower dan Jerónimos Monastery. Melewati Marquis of Pombal Square, lalu waktu bebas di Rossio Square; coba Portuguese Egg Tart di toko kue legendaris (biaya pribadi)."
+            },
+            {
+                "n": 8,
+                "title": "LISBON – TOLEDO – MADRID",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Kembali ke Madrid dengan singgah di Toledo: Alcázar of Toledo dan Toledo Cathedral. Tiba di Madrid, pengantaran di Los Reyes Españoles de la Plaza de Oriente, perkiraan pukul 19.30."
+            }
+        ],
+        "dates_label": "Januari – Desember 2027 (tiba di Madrid setiap hari Minggu)",
+        "price_from": 22200000,
+        "includes": [
+            "Akomodasi hotel bintang 3 selama 7 malam",
+            "Sarapan pagi (continental breakfast)",
+            "Transportasi dan tour sesuai program (seat in coach)",
+            "Pemandu berbahasa Inggris",
+            "Transfer bandara – hotel – titik pengantaran",
+            "PPh 2%"
+        ],
+        "excludes": [
+            "Tiket penerbangan internasional pulang pergi",
+            "Pengeluaran pribadi seperti mini bar, telepon, layanan kamar, laundry, tambahan makan di luar acara perjalanan, dan pengeluaran pribadi lainnya",
+            "Anak dan bayi yang menempati kursi sendiri tetap membayar biaya layanan",
+            "Biaya wajib, tiket masuk objek wisata dan optional tour (harga dapat berubah, tiket dibeli melalui pemandu)",
+            "Visa Schengen dan paspor",
+            "Makan siang, makan malam dan minuman",
+            "Tipping guide dan driver €10/orang/hari (tunai di tempat)"
+        ],
+        "terms": "<ul><li>Harga per orang: dewasa twin sharing Rp22.200.000; single supplement Rp11.500.000; 1 dewasa + 1 anak (2–11 tahun) Rp22.200.000; anak tanpa tempat tidur Rp18.650.000. Harga belum termasuk PPN 1,1%</li><li>Minimum keberangkatan 2 orang. Jadwal 2027, kedatangan di Madrid setiap hari Minggu: Jan 10, 17, 24, 31; Feb 7, 14, 21, 28; Mar 7, 14, 21, 28; Apr 4, 11, 18, 25; Mei 2, 9, 16, 23, 30; Jun 6, 13, 20, 27; Jul 4, 11, 18, 25; Agu 1, 8, 15, 22, 29; Sep 5, 12, 19, 26; Okt 3, 10, 17, 24, 31; Nov 7, 14, 21, 28; Des 5, 12, 19</li><li>Biaya tambahan dalam Euro adalah harga referensi dan dapat berubah. Contoh: Royal Palace of Madrid €18, Sagrada Familia basic entry €26, Alhambra Palace €22,27, Alcázar of Seville €15,5; kunjungan grup wajib Mijas dan Ronda; pajak kota wajib Barcelona, Lisbon dan Toledo dibayar bersama biaya tour; makan malam opsional (paella, flamenco, makan malam lokal Lisbon)</li><li>Uang muka Rp10.000.000/orang disertai tiket penerbangan; uang muka tidak dapat dikembalikan; pelunasan paling lambat 30 hari sebelum keberangkatan</li><li>Peserta wajib memiliki visa Schengen; peserta 80 tahun ke atas wajib didampingi anggota keluarga atau pendamping dewasa maksimal 75 tahun; peserta hamil menandatangani surat pernyataan</li><li>Transfer tersedia pukul 07.00–22.00, pengemudi menunggu maksimal 60 menit</li><li>Pembatalan: 30% (60–46 hari), 50% (45–30 hari), 100% (kurang dari 30 hari sebelum keberangkatan); deposit tidak dikembalikan</li><li>Itinerary, jadwal dan hotel dapat berubah sesuai lalu lintas, cuaca, dan kebijakan operator</li></ul>",
+        "countries": [
+            "spain",
+            "portugal"
+        ],
+        "available_until": "2027-12-19"
+    },
+    {
+        "region": "asia",
+        "route": "Narita – Kawaguchiko – Gotemba – Tokyo – Narita",
+        "has_shopping": true,
+        "is_featured": false,
+        "featured_sort": 0,
+        "sort": 0,
+        "flights_included": true,
+        "dp_min": 10000000,
+        "min_pax": 20,
+        "no": 69,
+        "type": "group",
+        "name": "Winter Japan Mono Tokyo",
+        "slug": "7d4n-winter-japan-mono-tokyo",
+        "duration": "7D4N",
+        "area_label": {
+            "en": "Japan",
+            "id": "Jepang"
+        },
+        "description": {
+            "en": "<p>Winter in Japan in one base: Mount Fuji views at Kawaguchiko and Oshino Hakkai, Gotemba Premium Outlets, and a Tokyo city tour, flying Royal Brunei Airlines.</p>",
+            "id": "<p>Musim dingin Jepang dengan rute ringkas: panorama Gunung Fuji di Kawaguchiko dan Oshino Hakkai, Gotemba Premium Outlets, dan city tour Tokyo, menggunakan Royal Brunei Airlines.</p>"
+        },
+        "highlights": [
+            "Mt. Fuji",
+            "Oshino Hakkai",
+            "Oishi Park",
+            "Gotemba Premium Outlets",
+            "Asakusa Sensoji Temple",
+            "Nakamise Shopping Street",
+            "Tokyo Skytree",
+            "Odaiba",
+            "Shibuya Scramble Crossing",
+            "Hachiko Statue"
+        ],
+        "cover": "tours/7d4n-winter-japan-mono-tokyo.webp",
+        "cover_alt": "Kolase foto Jepang: kawasan Fuji, kuil dan kota Tokyo",
+        "cover_credit": "Foto: brosur paket supplier",
+        "pdf": "pdf/7d4n-winter-japan-mono-tokyo.pdf",
+        "itinerary": [
+            {
+                "n": 1,
+                "title": "JAKARTA – BRUNEI DARUSSALAM – NARITA",
+                "meals": "",
+                "hotel": "",
+                "text": "Berkumpul di Bandara Soekarno-Hatta Terminal 3. CGK 13:15 – BWN 16:45 (BI); BWN 00:50 – NRT 07:30 (BI), transit Brunei Darussalam."
+            },
+            {
+                "n": 2,
+                "title": "NARITA – KAWAGUCHIKO",
+                "meals": "MM",
+                "hotel": "Tominoko Hotel (onsen) / setaraf",
+                "text": "Tiba di Narita, menuju kawasan Kawaguchiko dengan panorama Gunung Fuji. Mengunjungi Oshino Hakkai, desa tradisional dengan kolam mata air jernih, dan Oishi Park di tepi Danau Kawaguchi. Makan malam dan beristirahat di hotel."
+            },
+            {
+                "n": 3,
+                "title": "KAWAGUCHIKO – GOTEMBA – TOKYO",
+                "meals": "MP",
+                "hotel": "Lumiere Kasai 3★ / setaraf",
+                "text": "Setelah sarapan ke Gotemba Premium Outlets, pusat belanja branded dengan harga menarik. Lanjut ke Tokyo untuk check-in dan beristirahat."
+            },
+            {
+                "n": 4,
+                "title": "TOKYO CITY TOUR – NARITA",
+                "meals": "MP",
+                "hotel": "Art Hotel Narita 4★ / setaraf",
+                "text": "Asakusa Sensoji Temple dan Nakamise Shopping Street, photo stop Tokyo Skytree, kawasan Odaiba, Shibuya Scramble Crossing dan Hachiko Statue. Setelah itu menuju Narita untuk check-in hotel."
+            },
+            {
+                "n": 5,
+                "title": "NARITA FREE PROGRAM (NO BUS NO GUIDE)",
+                "meals": "MP",
+                "hotel": "Art Hotel Narita 4★ / setaraf",
+                "text": "Acara bebas tanpa bus dan tour guide. Waktu untuk berbelanja, bersantai, atau menjelajahi area sekitar hotel."
+            },
+            {
+                "n": 6,
+                "title": "NARITA – BRUNEI DARUSSALAM – JAKARTA",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Sarapan di hotel, diantar ke Narita International Airport. NRT 11:45 – BWN 17:15 (BI); BWN 00:35 – CGK 01:55 (BI)."
+            },
+            {
+                "n": 7,
+                "title": "TIBA DI JAKARTA",
+                "meals": "",
+                "hotel": "",
+                "text": "Tiba di Jakarta. Terima kasih telah mempercayakan Tabernacle Ways Tour and Travel untuk perjalanan Anda."
+            }
+        ],
+        "dates_label": "28 Februari 2027",
+        "price_from": 20150000,
+        "departures": [
+            {
+                "date": "2027-02-28",
+                "price_adult": 20150000,
+                "price_child": 19150000,
+                "single_supp": 6900000,
+                "quota": null,
+                "remaining": null,
+                "status": "available",
+                "note": ""
+            }
+        ],
+        "includes": [
+            "Tiket internasional CGK–BWN–NRT–BWN–CGK dengan Royal Brunei Airlines kelas ekonomi, termasuk pajak internasional dan YQ",
+            "Bagasi 20 kg sesuai ketentuan maskapai",
+            "Akomodasi hotel 3★/4★ atau setaraf (twin)",
+            "Bus pariwisata dan tiket masuk objek wisata",
+            "Acara tour dan makan sesuai itinerary",
+            "Tour guide dan tour leader",
+            "PPh 2%"
+        ],
+        "excludes": [
+            "Pengeluaran pribadi seperti mini bar, telepon, layanan kamar, laundry, tambahan makan di luar acara perjalanan, dan pengeluaran pribadi lainnya",
+            "Biaya kelebihan bagasi",
+            "Bea masuk barang di Indonesia dan negara yang dikunjungi",
+            "Biaya pembuatan dokumen perjalanan seperti paspor",
+            "Biaya tambahan menempati 1 kamar sendiri",
+            "Tour tambahan di luar program (optional tour)",
+            "Visa Jepang individu Rp2.600.000, waiver Rp500.000, Javes Rp400.000 per orang",
+            "Asuransi perjalanan grup (opsional) Rp250.000/orang",
+            "Tipping tour leader, guide dan driver Rp800.000/orang"
+        ],
+        "terms": "<ul><li>Minimum keberangkatan 20 peserta dewasa</li><li>Harga per orang: dewasa twin share Rp20.150.000; anak dengan bed/extra bed Rp20.150.000; anak tanpa bed Rp19.150.000; single supplement Rp6.900.000. Kolom Anak pada jadwal = anak tanpa bed</li><li>Program series group tour (konsorsium)</li><li>Uang muka Rp10.000.000/orang ditambah biaya visa (jika ada); uang muka tidak dapat dikembalikan</li><li>Airport tax, fuel surcharge, biaya visa dan asuransi dapat berubah sewaktu-waktu</li><li>Biaya visa tetap dibayar dan tidak dapat dikembalikan walaupun visa tidak disetujui kedutaan</li><li>Keberangkatan dilakukan bila peserta mencapai minimum; bila kurang, jadwal dapat ditunda, dijadwal ulang atau dibatalkan</li><li>Acara, hotel, penerbangan dan harga dapat berubah menyesuaikan kondisi; force majeure dari maskapai atau tujuan di luar tanggung jawab konsorsium</li></ul>",
+        "countries": [
+            "japan"
+        ],
+        "available_until": "2027-02-28"
+    },
+    {
+        "region": "europe",
+        "route": "Muscat – Moscow – Murmansk – Moscow – Muscat",
+        "has_shopping": false,
+        "is_featured": false,
+        "featured_sort": 0,
+        "sort": 0,
+        "flights_included": true,
+        "dp_min": 7000000,
+        "min_pax": 20,
+        "no": 70,
+        "type": "group",
+        "name": "Russia Aurora Hunting + Muscat Oman",
+        "slug": "8d6n-russia-aurora-hunting-muscat-oman",
+        "duration": "8D6N",
+        "area_label": {
+            "en": "Russia & Oman",
+            "id": "Rusia & Oman"
+        },
+        "description": {
+            "en": "<p>Hunt the northern lights in Murmansk, with the Red Square and Moscow city tour and a Muscat city tour on the way, flying Oman Air.</p>",
+            "id": "<p>Berburu cahaya utara di Murmansk, dengan city tour Moscow (Red Square) dan Muscat di sepanjang perjalanan, menggunakan Oman Air.</p>"
+        },
+        "highlights": [
+            "Muscat Oman City Tour",
+            "Aurora Hunting",
+            "Red Square",
+            "St. Basil's Cathedral",
+            "Sparrow Hills",
+            "Izmailovo Kremlin"
+        ],
+        "cover": "tours/8d6n-russia-aurora-hunting-muscat-oman.webp",
+        "cover_alt": "Kolase foto Rusia dan Oman: Red Square, Moscow dan Muscat",
+        "cover_credit": "Foto: brosur paket supplier",
+        "pdf": "pdf/8d6n-russia-aurora-hunting-muscat-oman.pdf",
+        "itinerary": [
+            {
+                "n": 1,
+                "title": "JAKARTA – MUSCAT",
+                "meals": "MM",
+                "hotel": "Muscat Gate Hotel 3★ / setaraf",
+                "text": "Berkumpul di Bandara Soekarno-Hatta Terminal 3. CGK 13:55 – MCT 18:30 (WY), transit Muscat. Makan malam, lalu check-in hotel."
+            },
+            {
+                "n": 2,
+                "title": "HALF DAY MUSCAT TOUR – MOSCOW",
+                "meals": "MP, MS (box)",
+                "hotel": "Intourist Kolomenskoye Hotel 4★ / setaraf",
+                "text": "Sarapan di hotel. City tour Muscat: Sultan Qaboos Grand Mosque dan Mutrah Souq (souvenir, parfum Arab, kerajinan lokal). MCT 13:00 – SVO 19:50 (WY). Tiba di Moscow, diantar ke hotel."
+            },
+            {
+                "n": 3,
+                "title": "MOSCOW – MURMANSK",
+                "meals": "MP",
+                "hotel": "Cosmos Hotel 4★ / setaraf",
+                "text": "Moscow city tour: photo stop di Red Square dan St. Basil's Cathedral, Kremlin dari luar, GUM Shopping Mall, Lenin Mausoleum dan Kazan Cathedral. Penerbangan domestik ke Murmansk, check-in hotel, lalu pengalaman Aurora Hunting."
+            },
+            {
+                "n": 4,
+                "title": "MURMANSK",
+                "meals": "MP",
+                "hotel": "Cosmos Hotel 4★ / setaraf",
+                "text": "Acara bebas. Optional tour: Murmansk City Tour (Lenin Nuclear Icebreaker, Alyosha Monument, Church of the Savior on Waters, Lighthouse, Submarine Kursk Memorial) US$75/orang (min 10 peserta); Sami Village Experience dengan reindeer dan husky US$120/orang; Aurora Hunting sesi ke-2 US$100/orang."
+            },
+            {
+                "n": 5,
+                "title": "MURMANSK – MOSCOW",
+                "meals": "MP, MM",
+                "hotel": "Intourist Kolomenskoye Hotel 4★ / setaraf",
+                "text": "Kembali ke Moscow dengan penerbangan domestik. Mengunjungi Arbat Walking Street, kawasan pedestrian dengan toko suvenir dan kafe, lalu diantar ke hotel."
+            },
+            {
+                "n": 6,
+                "title": "MOSCOW – MUSCAT",
+                "meals": "MP",
+                "hotel": "",
+                "text": "Melanjutkan city tour: Sparrow Hills, Triumphal Arch, Victory Monument, Moscow State University dan Izmailovo Kremlin (kawasan suvenir dan oleh-oleh). SVO 21:10 – MCT 05:10 (WY)."
+            },
+            {
+                "n": 7,
+                "title": "TIBA DI MUSCAT – FREE PROGRAM",
+                "meals": "",
+                "hotel": "Muscat Gate Hotel 3★ / setaraf",
+                "text": "Tiba di Muscat. Waktu bebas untuk beristirahat atau menjelajahi kota secara mandiri."
+            },
+            {
+                "n": 8,
+                "title": "MUSCAT – JAKARTA",
+                "meals": "MP",
+                "hotel": "",
+                "text": "MCT 01:45 – CGK 12:40 (WY). Tiba di Bandara Soekarno-Hatta dengan kenangan Aurora Borealis di Murmansk dan pesona Oman. Terima kasih telah mempercayakan Tabernacle Ways Tour and Travel."
+            }
+        ],
+        "dates_label": "10 Maret 2027",
+        "price_from": 33950000,
+        "departures": [
+            {
+                "date": "2027-03-10",
+                "price_adult": 33950000,
+                "price_child": 32700000,
+                "single_supp": 6200000,
+                "quota": null,
+                "remaining": null,
+                "status": "available",
+                "note": ""
+            }
+        ],
+        "includes": [
+            "Tiket internasional CGK–SVO–CGK dengan Oman Air kelas ekonomi (non refundable, non re-routeable, non endorsable)",
+            "Bagasi 30 kg sesuai ketentuan maskapai",
+            "Akomodasi hotel 3★/4★ (twin sharing)",
+            "Bus pariwisata dan tiket masuk objek wisata",
+            "Acara tour dan makan sesuai itinerary",
+            "Tour guide dan tour leader",
+            "PPh 2%"
+        ],
+        "excludes": [
+            "Pengeluaran pribadi seperti mini bar, telepon, layanan kamar, laundry, tambahan makan di luar acara perjalanan, dan pengeluaran pribadi lainnya",
+            "Biaya kelebihan bagasi",
+            "Bea masuk barang di Indonesia dan negara yang dikunjungi",
+            "Biaya pembuatan dokumen perjalanan seperti paspor",
+            "Biaya tambahan menempati 1 kamar sendiri",
+            "Tour tambahan di luar program (optional tour)",
+            "Visa Rusia Rp1.600.000/orang",
+            "International tax dan surcharge Rp2.900.000/orang",
+            "Asuransi perjalanan Rp1.500.000/orang",
+            "Tipping guide, driver dan tour leader Rp2.700.000/orang"
+        ],
+        "terms": "<ul><li>Minimum keberangkatan 20 peserta dewasa</li><li>Harga per orang: dewasa twin/triple Rp33.950.000; anak dengan bed Rp33.950.000; anak tanpa bed Rp32.700.000; single supplement Rp6.200.000. Kolom Anak pada jadwal = anak tanpa bed</li><li>Program series group tour (konsorsium)</li><li>Uang muka Rp7.000.000/orang ditambah biaya visa (jika ada); uang muka tidak dapat dikembalikan</li><li>Airport tax, fuel surcharge, biaya visa dan asuransi dapat berubah sewaktu-waktu</li><li>Biaya visa tetap dibayar walaupun visa tidak disetujui kedutaan</li><li>Pelunasan paling lambat 30 hari sebelum keberangkatan</li><li>Pembatalan: 50% (35–16 hari), 75% (15–8 hari), 100% (7 hari atau kurang sebelum keberangkatan)</li><li>Acara, hotel, penerbangan dan harga dapat berubah menyesuaikan kondisi; deviasi dikenakan biaya sesuai maskapai</li></ul>",
+        "countries": [
+            "russia",
+            "oman"
+        ],
+        "available_until": "2027-03-10"
     }
 ]

@@ -3842,5 +3842,239 @@
             "Tipping for tour leader and driver IDR 1,350,000 per person"
         ],
         "terms": "<ul><li>Price per person: adult twin/triple IDR 45,200,000; child with extra bed (under 12) IDR 44,150,000; child no bed (under 6) IDR 42,100,000; infant (under 23 months) IDR 8,450,000; single supplement IDR 16,600,000</li><li>Minimum departure 20 adults</li><li>Full payment for Australia routes at the latest D-31</li><li>If the Australian visa is rejected, cancellation fees apply as per the terms</li></ul>"
+    },
+    "3d2n-lombok-pink-beach": {
+        "name": "Lombok Pink Beach",
+        "dates_label": "December 2026 – 20 December 2027",
+        "itinerary": [
+            {
+                "title": "LOMBOK AIRPORT – EXPLORING MANDALIKA",
+                "text": "Arrive at Lombok International Airport and meet our team. Lunch at a local restaurant, then Sukarara village (songket weaving centre, with a chance to try traditional dress for photos) and Sade traditional village to learn about Sasak culture. Continue to Mandalika Beach Park with the Mandalika International Circuit as backdrop, Mawun Beach and Selong Belanak Beach. Dinner at a restaurant, then hotel check-in.",
+                "hotel": ""
+            },
+            {
+                "title": "EXPLORING PINK BEACH",
+                "text": "After breakfast go to Tanjung Luar Harbour, then take a private boat to Pulau Pasir, Tangsi Beach (Pink Beach) and snorkel at Gili Petelu. Seafood BBQ lunch prepared by the boat crew, then Tangsi Hill for a view of Pink Beach from above. Back at Tanjung Luar, continue to Merese Hill for the sunset, dinner, and return to the hotel.",
+                "hotel": ""
+            },
+            {
+                "title": "LOMBOK EXOTIC – AIRPORT TRANSFER",
+                "text": "After breakfast and check-out: Ampenan Old Town, the Islamic Center Mataram and Senggigi Beach. Ayam Taliwang lunch, souvenir shopping, then Banyumulek village (pottery centre). Transfer to Lombok International Airport for the flight home.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "Hotel accommodation for 2 nights, twin share",
+            "Daily buffet breakfast at the hotel",
+            "Private transport throughout the tour",
+            "3 lunches and 2 dinners at restaurants as per itinerary",
+            "Private outrigger boat to Pink Beach",
+            "Driver cum guide",
+            "Mineral water, cold soft drinks and wet tissue in the cool box during the trip",
+            "Parking fees and entrance tickets as per itinerary",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Flight tickets",
+            "Personal expenses such as mini bar, telephone, room service, laundry, extra meals outside the itinerary and other personal costs",
+            "Children and infants occupying their own seat still pay the service charge",
+            "Optional tours outside the package program",
+            "Tipping for driver and guide (voluntary)"
+        ],
+        "terms": "<ul><li>Price per person in Rupiah, twin share, for 4–5 / 6–7 / 8–9 / 10 travellers: Panfilla Kuta 3-star IDR 3,300,000 / 3,150,000 / 3,100,000 / 3,000,000; JM Kuta 3-star IDR 3,350,000 / 3,200,000 / 3,150,000 / 3,050,000; Montana Ocean 4-star IDR 3,600,000 / 3,450,000 / 3,400,000 / 3,300,000; Sima Mandalika and Raja Kuta 4-star IDR 3,700,000 / 3,550,000 / 3,500,000 / 3,400,000</li><li>Single supplement: IDR 650,000 (Panfilla), 750,000 (JM Kuta), 900,000 (Montana Ocean), 1,050,000 (Sima Mandalika and Raja Kuta)</li><li>Valid for the domestic market and KITAS holders, low season; high season (Christmas, New Year, Lebaran, MotoGP, special events) is priced separately</li><li>Minimum 4 travellers; special group rates available for group bookings</li><li>Booking is confirmed with a 50% down payment, balance at the latest 7 days before departure; payments received are non-refundable</li><li>All transport is private, not shared with other travellers</li><li>The program may change with weather, road and field conditions; water and outdoor activities follow safety conditions</li><li>Other hotel and villa rates available on request</li></ul>"
+    },
+    "8d7n-sunny-europe": {
+        "name": "Sunny Europe",
+        "dates_label": "January – December 2027 (arrive in Madrid every Sunday)",
+        "itinerary": [
+            {
+                "title": "MADRID",
+                "text": "Arrive at Madrid Airport, meet and transfer to the hotel for check-in and rest.",
+                "hotel": ""
+            },
+            {
+                "title": "MADRID – ZARAGOZA",
+                "text": "Drive through central Madrid past Cibeles Fountain, visit Plaza Mayor, Plaza de España, the Royal Palace of Madrid and Puerta del Sol. Continue to Zaragoza for the Basilica of Our Lady of the Pillar. Royal Palace tickets are best booked online in advance.",
+                "hotel": ""
+            },
+            {
+                "title": "ZARAGOZA – BARCELONA",
+                "text": "On to Barcelona: Columbus Monument, La Rambla and the Sagrada Família. Stop at Camp Nou Stadium for photos (outside only because of renovation), then the Olympic Stadium on Montjuïc Hill. Free time at Plaça de Catalunya. Sagrada Família tickets are best booked online in high season.",
+                "hotel": ""
+            },
+            {
+                "title": "BARCELONA – VALENCIA – ALICANTE",
+                "text": "Travel to Valencia: City Hall Square, the Ancient City Gates and Valencia Cathedral, plus a photo stop at the City of Arts and Sciences. Continue to Alicante.",
+                "hotel": ""
+            },
+            {
+                "title": "ALICANTE – MIJAS – GRANADA – MALAGA",
+                "text": "Drive to Granada. Choose to visit the Alhambra Palace or have free time in Granada's old town, then the compulsory group visit to Mijas (at your own cost), a white Andalusian village. Alhambra tickets are best booked online as quotas are limited.",
+                "hotel": ""
+            },
+            {
+                "title": "MALAGA – RONDA – SEVILLE",
+                "text": "Compulsory group visit to Ronda (at your own cost), with white houses on the cliff edge and the Puente Nuevo bridge. Then Seville: Seville Cathedral, the Alcázar of Seville, the Santa Cruz quarter, Torre del Oro, Maria Luisa Park and Plaza de España.",
+                "hotel": ""
+            },
+            {
+                "title": "SEVILLE – LISBON",
+                "text": "Travel to Lisbon: Cabo da Roca with views over the Atlantic Ocean, Belém Tower and Jerónimos Monastery. Drive past Marquis of Pombal Square, then free time at Rossio Square; try a Portuguese egg tart at a pastry shop over a century old (own cost).",
+                "hotel": ""
+            },
+            {
+                "title": "LISBON – TOLEDO – MADRID",
+                "text": "Return to Madrid with a stop in Toledo: the Alcázar of Toledo and Toledo Cathedral. Drop-off at Los Reyes Españoles in Plaza de Oriente, estimated at 19:30.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "7 nights in 3-star hotels",
+            "Continental breakfast",
+            "Transport and tour as per program (seat in coach)",
+            "English-speaking tour guide",
+            "Airport – hotel – drop-off point transfer",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "International return flights",
+            "Personal expenses such as mini bar, telephone, room service, laundry, extra meals outside the itinerary and other personal costs",
+            "Children and infants occupying their own seat still pay the service charge",
+            "Mandatory fees, entrance tickets and optional tours (prices may change, tickets bought through the guide)",
+            "Schengen visa and passport",
+            "Lunch, dinner and drinks",
+            "Tipping for guide and driver EUR 10 per person per day (cash on site)"
+        ],
+        "terms": "<ul><li>Price per person: adult twin sharing IDR 22,200,000; single supplement IDR 11,500,000; 1 adult + 1 child (2–11 years) IDR 22,200,000; child without bed IDR 18,650,000. Prices exclude 1.1% VAT</li><li>Minimum 2 travellers. 2027 schedule, arrival in Madrid every Sunday: Jan 10, 17, 24, 31; Feb 7, 14, 21, 28; Mar 7, 14, 21, 28; Apr 4, 11, 18, 25; May 2, 9, 16, 23, 30; Jun 6, 13, 20, 27; Jul 4, 11, 18, 25; Aug 1, 8, 15, 22, 29; Sep 5, 12, 19, 26; Oct 3, 10, 17, 24, 31; Nov 7, 14, 21, 28; Dec 5, 12, 19</li><li>Extra costs in Euro are reference prices and may change. Examples: Royal Palace of Madrid EUR 18, Sagrada Familia basic entry EUR 26, Alhambra Palace EUR 22.27, Alcázar of Seville EUR 15.5; compulsory group visits to Mijas and Ronda; mandatory city tax for Barcelona, Lisbon and Toledo paid together with the tour fee; optional dinners (paella, flamenco, Lisbon local dinner)</li><li>Down payment IDR 10,000,000 per person with a copy of the flight ticket; the down payment is non-refundable; full payment at the latest 30 days before departure</li><li>A valid Schengen visa is required; travellers aged 80 and over must be accompanied by a family member or adult companion aged 75 or under; pregnant travellers sign a statement</li><li>Transfers run 07:00–22:00; the driver waits at most 60 minutes</li><li>Cancellation: 30% (60–46 days), 50% (45–30 days), 100% (under 30 days before departure); deposit not refunded</li><li>Itinerary, schedule and hotels may change with traffic, weather and operator policy</li></ul>"
+    },
+    "7d4n-winter-japan-mono-tokyo": {
+        "name": "Winter Japan Mono Tokyo",
+        "dates_label": "28 February 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA – BRUNEI DARUSSALAM – NARITA",
+                "text": "Meet at Soekarno-Hatta Terminal 3. CGK 13:15 – BWN 16:45 (BI); BWN 00:50 – NRT 07:30 (BI), transit in Brunei Darussalam.",
+                "hotel": ""
+            },
+            {
+                "title": "NARITA – KAWAGUCHIKO",
+                "text": "Arrive at Narita and drive to the Kawaguchiko area, known for its Mount Fuji views. Visit Oshino Hakkai, a traditional village with clear spring ponds, and Oishi Park on the shore of Lake Kawaguchi. Dinner and rest at the hotel.",
+                "hotel": "Tominoko Hotel (onsen) or similar"
+            },
+            {
+                "title": "KAWAGUCHIKO – GOTEMBA – TOKYO",
+                "text": "After breakfast go to Gotemba Premium Outlets, a popular shopping centre with branded goods at attractive prices. Continue to Tokyo for check-in and rest.",
+                "hotel": "Lumiere Kasai 3-star or similar"
+            },
+            {
+                "title": "TOKYO CITY TOUR – NARITA",
+                "text": "Asakusa Sensoji Temple and Nakamise Shopping Street, a photo stop at Tokyo Skytree, the Odaiba area, Shibuya Scramble Crossing and the Hachiko Statue. Then travel to Narita and check in at the hotel.",
+                "hotel": "Art Hotel Narita 4-star or similar"
+            },
+            {
+                "title": "NARITA FREE PROGRAM (NO BUS, NO GUIDE)",
+                "text": "A free day without bus or tour guide. Time to shop, relax or explore the area around the hotel.",
+                "hotel": "Art Hotel Narita 4-star or similar"
+            },
+            {
+                "title": "NARITA – BRUNEI DARUSSALAM – JAKARTA",
+                "text": "Breakfast at the hotel, then transfer to Narita International Airport. NRT 11:45 – BWN 17:15 (BI); BWN 00:35 – CGK 01:55 (BI).",
+                "hotel": ""
+            },
+            {
+                "title": "ARRIVAL IN JAKARTA",
+                "text": "Arrive in Jakarta. Thank you for trusting Tabernacle Ways Tour and Travel with your journey.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "International tickets CGK–BWN–NRT–BWN–CGK on Royal Brunei Airlines economy class, including international tax and YQ",
+            "20 kg baggage as per airline rules",
+            "3-star/4-star hotels or similar (twin)",
+            "Tourist coach and entrance tickets",
+            "Tour program and meals as per itinerary",
+            "Tour guide and tour leader",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as mini bar, telephone, room service, laundry, extra meals outside the itinerary and other personal costs",
+            "Excess baggage charges",
+            "Import duty in Indonesia and the countries visited",
+            "Travel documents such as a passport",
+            "Extra charge for a single room",
+            "Optional tours outside the program",
+            "Japan visa: individual IDR 2,600,000, waiver IDR 500,000, Javes IDR 400,000 per person",
+            "Group travel insurance (optional) IDR 250,000 per person",
+            "Tipping for tour leader, guide and driver IDR 800,000 per person"
+        ],
+        "terms": "<ul><li>Minimum 20 adult travellers</li><li>Price per person: adult twin share IDR 20,150,000; child with bed/extra bed IDR 20,150,000; child without bed IDR 19,150,000; single supplement IDR 6,900,000. The Child column in the schedule = child without bed</li><li>Series group tour (consortium)</li><li>Down payment IDR 10,000,000 per person plus visa fee (if any); the down payment is non-refundable</li><li>Airport tax, fuel surcharge, visa fees and insurance may change at any time</li><li>Visa fees are still payable and non-refundable even if the visa is not approved by the embassy</li><li>The tour departs once the minimum number is reached; otherwise it may be postponed, rescheduled or cancelled</li><li>Program, hotels, flights and prices may change with conditions; airline or local force majeure is outside the consortium's responsibility</li></ul>"
+    },
+    "8d6n-russia-aurora-hunting-muscat-oman": {
+        "name": "Russia Aurora Hunting + Muscat Oman",
+        "dates_label": "10 March 2027",
+        "itinerary": [
+            {
+                "title": "JAKARTA – MUSCAT",
+                "text": "Meet at Soekarno-Hatta Terminal 3. CGK 13:55 – MCT 18:30 (WY), transit in Muscat. Dinner, then hotel check-in.",
+                "hotel": "Muscat Gate Hotel 3-star or similar"
+            },
+            {
+                "title": "HALF DAY MUSCAT TOUR – MOSCOW",
+                "text": "Breakfast at the hotel. Muscat city tour: Sultan Qaboos Grand Mosque and Mutrah Souq (souvenirs, Arabian perfume, local crafts). MCT 13:00 – SVO 19:50 (WY). Arrive in Moscow and transfer to the hotel.",
+                "hotel": "Intourist Kolomenskoye Hotel 4-star or similar"
+            },
+            {
+                "title": "MOSCOW – MURMANSK",
+                "text": "Moscow city tour: photo stops at Red Square and St. Basil's Cathedral, the Kremlin from outside, GUM Shopping Mall, Lenin Mausoleum and Kazan Cathedral. Domestic flight to Murmansk, hotel check-in, then the Aurora Hunting experience.",
+                "hotel": "Cosmos Hotel 4-star or similar"
+            },
+            {
+                "title": "MURMANSK",
+                "text": "Free day. Optional tours: Murmansk City Tour (Lenin Nuclear Icebreaker, Alyosha Monument, Church of the Savior on Waters, Lighthouse, Submarine Kursk Memorial) USD 75 per person (min 10 travellers); Sami Village Experience with reindeer and huskies USD 120 per person; second Aurora Hunting session USD 100 per person.",
+                "hotel": "Cosmos Hotel 4-star or similar"
+            },
+            {
+                "title": "MURMANSK – MOSCOW",
+                "text": "Fly back to Moscow on a domestic flight. Visit Arbat Walking Street, a pedestrian area with souvenir shops and cafés, then transfer to the hotel.",
+                "hotel": "Intourist Kolomenskoye Hotel 4-star or similar"
+            },
+            {
+                "title": "MOSCOW – MUSCAT",
+                "text": "Continue the Moscow city tour: Sparrow Hills, Triumphal Arch, Victory Monument, Moscow State University and Izmailovo Kremlin (souvenir area). SVO 21:10 – MCT 05:10 (WY).",
+                "hotel": ""
+            },
+            {
+                "title": "ARRIVAL IN MUSCAT – FREE PROGRAM",
+                "text": "Arrive in Muscat. Free time to rest or explore the city on your own.",
+                "hotel": "Muscat Gate Hotel 3-star or similar"
+            },
+            {
+                "title": "MUSCAT – JAKARTA",
+                "text": "MCT 01:45 – CGK 12:40 (WY). Arrive at Soekarno-Hatta with memories of the Aurora Borealis in Murmansk and the charm of Oman. Thank you for trusting Tabernacle Ways Tour and Travel.",
+                "hotel": ""
+            }
+        ],
+        "includes": [
+            "International tickets CGK–SVO–CGK on Oman Air economy class (non-refundable, non re-routeable, non-endorsable)",
+            "30 kg baggage as per airline rules",
+            "3-star/4-star hotels (twin sharing)",
+            "Tourist coach and entrance tickets",
+            "Tour program and meals as per itinerary",
+            "Tour guide and tour leader",
+            "2% income tax (PPh)"
+        ],
+        "excludes": [
+            "Personal expenses such as mini bar, telephone, room service, laundry, extra meals outside the itinerary and other personal costs",
+            "Excess baggage charges",
+            "Import duty in Indonesia and the countries visited",
+            "Travel documents such as a passport",
+            "Extra charge for a single room",
+            "Optional tours outside the program",
+            "Russia visa IDR 1,600,000 per person",
+            "International tax and surcharges IDR 2,900,000 per person",
+            "Travel insurance IDR 1,500,000 per person",
+            "Tipping for guide, driver and tour leader IDR 2,700,000 per person"
+        ],
+        "terms": "<ul><li>Minimum 20 adult travellers</li><li>Price per person: adult twin/triple IDR 33,950,000; child with bed IDR 33,950,000; child without bed IDR 32,700,000; single supplement IDR 6,200,000. The Child column in the schedule = child without bed</li><li>Series group tour (consortium)</li><li>Down payment IDR 7,000,000 per person plus visa fee (if any); the down payment is non-refundable</li><li>Airport tax, fuel surcharge, visa fees and insurance may change at any time</li><li>Visa fees are still payable even if the visa is not approved by the embassy</li><li>Full payment at the latest 30 days before departure</li><li>Cancellation: 50% (35–16 days), 75% (15–8 days), 100% (7 days or less before departure)</li><li>Program, hotels, flights and prices may change with conditions; deviations are charged according to the airline</li></ul>"
     }
 }

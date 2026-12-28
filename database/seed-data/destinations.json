@@ -349,5 +349,23 @@
     "slug": "iceland",
     "region": "europe",
     "sort": 48
+  },
+  {
+    "name": {
+      "en": "Portugal",
+      "id": "Portugal"
+    },
+    "slug": "portugal",
+    "region": "europe",
+    "sort": 49
+  },
+  {
+    "name": {
+      "en": "Oman",
+      "id": "Oman"
+    },
+    "slug": "oman",
+    "region": "middle-east",
+    "sort": 50
   }
 ]
